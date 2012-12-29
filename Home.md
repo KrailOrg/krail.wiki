@@ -5,3 +5,5 @@ But then I decided this could form a more substantial reference application so t
 So I keep adding bits to it ... I hope you will find some of it useful.
 
 You will find the documentation [here](https://sites.google.com/site/q3cjava/), though I have only just started to write it ... 
+
+[Contributions](https://sites.google.com/site/q3cjava/#TOC-Contributions) would be very welcome.
