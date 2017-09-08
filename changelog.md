@@ -2,6 +2,148 @@
 # Change Log for krail
 
 
+# [0.10.2.0](https://github.com/davidsowerby/krail/tree/0.10.2.0) (2017-08-31)
+
+## Summary
+
+- Fix [626](https://github.com/davidsowerby/krail/issues/626) Gradle wrapper was git ignored
+- Tutorial I18N Components and Validation Complete
+- Tutorial I18N Complete
+- Tutorial User Access Control Complete
+- Tutorial Configuration from ini file complete
+- Tutorial Options and UserHierarchies Complete
+- Tutorial User Notification complete
+- Tutorial UI & Theme complete
+- Tutorial 'Pages and Navigation' complete
+
+
+## Issues closed
+   None
+
+## Detail
+
+Fix [626](https://github.com/davidsowerby/krail/issues/626) Gradle wrapper was git ignored
+
+Removed redundant Kotlin dependencies
+Updated wrapper task to 4.1
+Tutorial updates
+removed mavneLocal() from build.gradle to avoid difference between local and public run
+
+
+---
+
+Tutorial I18N Components and Validation Complete
+
+
+---
+
+Tutorial I18N Complete
+
+
+---
+
+Tutorial User Access Control Complete
+
+
+---
+
+Tutorial Configuration from ini file complete
+
+
+---
+
+Tutorial Options and UserHierarchies Complete
+
+
+---
+
+Tutorial User Notification complete
+
+
+---
+
+Tutorial UI & Theme complete
+
+
+---
+
+Tutorial 'Pages and Navigation' complete
+
+
+---
+---
+
+# [0.10.1.0](https://github.com/davidsowerby/krail/tree/0.10.1.0) (2017-08-27)
+
+## Summary
+
+- KayTee plugin updated
+- Tutorial 'Getting Started' amended.  Tutorial functional at this point
+- Amend Tutorial
+
+
+## Issues closed
+   None
+
+## Detail
+
+KayTee plugin updated
+
+
+---
+
+Tutorial 'Getting Started' amended.  Tutorial functional at this point
+
+
+---
+
+Amend Tutorial
+
+
+---
+---
+
+# [0.10.0.2](https://github.com/davidsowerby/krail/tree/0.10.0.2) (2017-08-27)
+
+## Summary
+
+- Disabled changelog, causing build to fail
+- Tutorial updates
+- KayTee plugin updated to 0.17.0.0
+- Kotlin to 1.1.4-2
+- Update README.md
+
+
+## Issues closed
+   None
+
+## Detail
+
+Disabled changelog, causing build to fail
+
+
+---
+
+Tutorial updates
+
+
+---
+
+KayTee plugin updated to 0.17.0.0
+
+
+---
+
+Kotlin to 1.1.4-2
+
+
+---
+
+Update README.md
+
+---
+---
+
 # [0.10.0.0](https://github.com/davidsowerby/krail/tree/0.10.0.0) (2017-08-23)
 
 ## Summary
@@ -599,7 +741,7 @@ Also added licence as badge
 - Code coverage 86%
 - Fix [514](https://github.com/davidsowerby/krail/issues/514) Vaadin 7.6.2
 - Fix [517](https://github.com/davidsowerby/krail/issues/517) Tests corrected
-- [15](https://github.com/davidsowerby/q3c-testUtil/issues/15) separated q3c-testUtil from master build
+- [15](https://github.com/davidsowerby/q3c-testutils/issues/15) separated q3c-testUtil from master build
 - Fix [515](https://github.com/davidsowerby/krail/issues/515) injector made package visible
 - [513](https://github.com/davidsowerby/krail/issues/513) backed out of separation from master
 - [513](https://github.com/davidsowerby/krail/issues/513) adding coverage via coveralls
@@ -767,7 +909,7 @@ Needed   patternCacheKey.getKeyAsEnum() resolving from mock
 
 ---
 
-[15](https://github.com/davidsowerby/q3c-testUtil/issues/15) separated q3c-testUtil from master build
+[15](https://github.com/davidsowerby/q3c-testutils/issues/15) separated q3c-testUtil from master build
 
 
 ---
@@ -2357,583 +2499,6 @@ Delete tutorial00
 ---
 
 Create tutorial00
-
----
----
-
-# [0.9.3](https://github.com/davidsowerby/krail/tree/0.9.3) (2015-05-19)
-
-## Summary
-
-- Released at version 0.9.3
-- Amended release notes
-- Release notes and version.properties generated
-- Placeholder for documentation
-- Updated version info
-- Fix [388](https://github.com/davidsowerby/krail/issues/388) Vaadin 7.4.6
-- Fix [378](https://github.com/davidsowerby/krail/issues/378) Guice 4.0
-- Fix [379](https://github.com/davidsowerby/krail/issues/379) Vaadin 7.4.5
-- Updated javadoc and corrected key detection
-- Bintray upload changes
-- See [391](https://github.com/davidsowerby/krail/issues/391) Options added to DefaultApplicationUI
-- Adding docs folder and MkDocs file
-- Various I18N improvements
-- See [283](https://github.com/davidsowerby/krail/issues/283).  loadData() was called even when out of focus
-- See [283](https://github.com/davidsowerby/krail/issues/283) ViewBase reconstructs components only when needed
-- See [374](https://github.com/davidsowerby/krail/issues/374) Changes to ScopedUIProvider to reduce new application setup
-- Fix [384](https://github.com/davidsowerby/krail/issues/384) ID inconsistently applied when class is enhanced
-- Fix [383](https://github.com/davidsowerby/krail/issues/383) Fluent interface added to NavigationState
-- Fix [382](https://github.com/davidsowerby/krail/issues/382) Navigator.navigateTo updates fragment
-- Removed unused LabelKey and corrected test
-- Option added to DefaultApplicationUI
-- Fix [373](https://github.com/davidsowerby/krail/issues/373) Exclude pages from navigation
-- Fix [256](https://github.com/davidsowerby/krail/issues/256) Position index added to Sitemap loaders
-- Fixed test
-- Fix [375](https://github.com/davidsowerby/krail/issues/375) File based Sitemap loading deprecated
-- Fix [371](https://github.com/davidsowerby/krail/issues/371) ViewBase implements beforeBuild()
-- See [374](https://github.com/davidsowerby/krail/issues/374) UIModule provides defaults
-- Fix [372](https://github.com/davidsowerby/krail/issues/372) Change validation API version
-- Javadoc only
-- Fix [370](https://github.com/davidsowerby/krail/issues/370) Scoped UI init order
-- DefaultUIModule added
-- Update README.md
-
-
-## Issues closed
-
-### Fixes
-- [370](https://github.com/davidsowerby/krail/issues/370) Locale changes fired before UI components constructed
-- [372](https://github.com/davidsowerby/krail/issues/372) Widgetset not compiling
-- [382](https://github.com/davidsowerby/krail/issues/382) Navigator.navigateTo(navigationState) throws NPE
-- [384](https://github.com/davidsowerby/krail/issues/384) ID.getId() and getIdc() inconsistent for enhanced classes
-- [387](https://github.com/davidsowerby/krail/issues/387) I18NProcessor misses enhanced objects
- 
-
-### Enhancements
-- [371](https://github.com/davidsowerby/krail/issues/371) ViewBase to implement beforeBuild
-- [373](https://github.com/davidsowerby/krail/issues/373) Exclude pages from navigation
-- [375](https://github.com/davidsowerby/krail/issues/375) Deprecate file based sitemap definition
-- [383](https://github.com/davidsowerby/krail/issues/383) Fluent interface for NavigationState
-- [386](https://github.com/davidsowerby/krail/issues/386) ViewBase should annotate rootComponent @I18N
-- [389](https://github.com/davidsowerby/krail/issues/389) I18N processing - handling of container components
- 
-
-### Tasks
-- [256](https://github.com/davidsowerby/krail/issues/256) Add position index to Sitemap loaders
-- [378](https://github.com/davidsowerby/krail/issues/378) Guice 4.0
-- [379](https://github.com/davidsowerby/krail/issues/379) Vaadin 7.4.5
-- [388](https://github.com/davidsowerby/krail/issues/388) Vaadin 7.4.6
- 
-
-
-## Detail
-
-Released at version 0.9.3
-
----
-
-Amended release notes
-
-
----
-
-Release notes and version.properties generated
-
----
-
-Placeholder for documentation
-
-
----
-
-Updated version info
-
-
----
-
-Fix [388](https://github.com/davidsowerby/krail/issues/388) Vaadin 7.4.6
-
-
----
-
-Fix [378](https://github.com/davidsowerby/krail/issues/378) Guice 4.0
-
-
----
-
-Fix [379](https://github.com/davidsowerby/krail/issues/379) Vaadin 7.4.5
-
-
----
-
-Updated javadoc and corrected key detection
-
-processTable and processGrid were looking for a LabelKey in columns - corrected to I18NKey
-
-
----
-
-Bintray upload changes
-
-dryRun=true by default (set by krail-master), unless overridden by individual projects
-
-
----
-
-See [391](https://github.com/davidsowerby/krail/issues/391) Options added to DefaultApplicationUI
-
-Limited usefulness until there is a way enabling the user to select what they want
-
-
----
-
-Adding docs folder and MkDocs file
-
-
----
-
-Various I18N improvements
-
-The method for identifying fields with annotations has been simplified, and reduces the number of fields unnecessarily accessed.  Drill down options have been removed from all I18N annotations apart from @I18N itself.  No drill down now occurs unless a field or class is explicitly marked with @18N.
-
-Fix [386](https://github.com/davidsowerby/krail/issues/386) Decided not to do this - the rules for drill down are clearer now, and typically the rootComponent is just a layout - the fields may well be held in a View
-
-Fix [387](https://github.com/davidsowerby/krail/issues/387) Separated the identification of the class for the I18NProcessor target into I18NHostClassIdentifier.  The current default implementation only identifies Guice AOP enhanced classes, but could be easily extended for javassist and cglib etc
-
-Fix [389](https://github.com/davidsowerby/krail/issues/389) Decided this does not actually work well in practice.  As now implemented, drill down only occurs if a component has an explicit @18N annotation (default is drillDown=true).
-
-
----
-
-See [283](https://github.com/davidsowerby/krail/issues/283).  loadData() was called even when out of focus
-
-Was using the UIBus to trigger a call to loadData, but that means that all views that have been created wihtin a UIScope would be called to load data, even if they are no longer active.  Modified to use direct interface call (ultimately from Navigator) so that load data is only called when the view becomes active.
-
-
----
-
-See [283](https://github.com/davidsowerby/krail/issues/283) ViewBase reconstructs components only when needed
-
-ViewBase delegates to a doBuild for sub-classes to implement, and uses a flag to decide whether a rebuild is necessary or not.  This removes the situation where the field components are reconstructed every time a View is selected.  It is still possible to force a rebuild by clearing the flag in the beforeBuild() method.
-
-At loadData() method has been added, and is called by a @Handler for the AfterViewChangeBusMessage - it is empty by default, and may not be needed when a view is based on Vaadin containers.
-
-The unnecessary translation of keys has not yet been addressed.
-
-
----
-
-See [374](https://github.com/davidsowerby/krail/issues/374) Changes to ScopedUIProvider to reduce new application setup
-
-ScopedUIProvider used to require sub-classing for any application which chose to implement its own UI, and the new sub-class required binding in a sub-class of DefaultUIModule.  There is now a simpler way to bind the UI class to the underlying Vaadin UIProvider with a one line change in a sub-class of  DefaultUIModule.  Sub-classing of ScopedUIProvider is now only required for applications which use multiple UI classes
-
-
----
-
-Fix [384](https://github.com/davidsowerby/krail/issues/384) ID inconsistently applied when class is enhanced
-
-An enhanced class name contains, for example, $$EnhancerByGuice3f556345 when taken from an instance.  This meant that ID.getId() and ID.getIdc()  return different results for an enhanced class.  Fixed by using ClassnameUtil to return the class name without the enhanced portion.
-Also, DefaultErrorView logs the error as well as displaying it
-
-
----
-
-Fix [383](https://github.com/davidsowerby/krail/issues/383) Fluent interface added to NavigationState
-
-
----
-
-Fix [382](https://github.com/davidsowerby/krail/issues/382) Navigator.navigateTo updates fragment
-
- When Navigator.navigateTo(NavigationState) is called, the NavigationState is always updated using URIFragmentHandler.updateFragment.  This means the caller does not have to remember to do so, and also means that the calling method may not then need to inject URIFragmentHandler to do the update.
-
-
----
-
-Removed unused LabelKey and corrected test
-
-
----
-
-Option added to DefaultApplicationUI
-
-
----
-
-Fix [373](https://github.com/davidsowerby/krail/issues/373) Exclude pages from navigation
-
-The positionIndex for pages is utilised for identifying pages which should not be displayed in navigation components. A positionIndex of < 0 is excluded.  NoNavFilter is used for exclusion during the process of loading the navigation components.
-
-UserSitemapNode now carries a copy of the positionIndex (as opposed to referencing the MasterSitemapNode), to offer the developer the potential to provide a different presentation order in navigation components, depending on some characteristic of the user.
-
-Fix [256](https://github.com/davidsowerby/krail/issues/256) Position index added to Sitemap loaders
-
-The Annotation and Direct sitemap modules and loaders handle a position index for pages which allows the order of pages to be specified (the position index is relative, that is, it is used to sort the page order and it does not therefore matter whether there are gaps in numbering). The File based sitemap has been deprecated and therefore not modified
-
-
----
-
-Fix [256](https://github.com/davidsowerby/krail/issues/256) Position index added to Sitemap loaders
-
-The Annotation and Direct sitemap modules and loaders handle a position index for pages which allows the order of pages to be specified (the position index is relative, that is, it is used to sort the page order and it does not therefore matter whether there are gaps in numbering). The File based sitemap has been deprecated and therefore not modified
-
-
----
-
-Fixed test
-
-Test failed as a result of changes for [374](https://github.com/davidsowerby/krail/issues/374)
-
-
----
-
-Fix [375](https://github.com/davidsowerby/krail/issues/375) File based Sitemap loading deprecated
-
-
----
-
-Fix [371](https://github.com/davidsowerby/krail/issues/371) ViewBase implements beforeBuild()
-
-ViewBase provides an empty implementation of beforeBuild(), as this method is rarely used.  Removed empty implementations from existing Views.
-
-
----
-
-See [374](https://github.com/davidsowerby/krail/issues/374) UIModule provides defaults
-
-UIModule was previously abstract and had to be sub-classed for every application.  It has been renamed DefaultUIModule, and uses DefaultApplicationUI to remove the need for sub-classing.  Other potential areas for simplification still to be looked at include the reworking of ScopedUIProvider so that it does not need to be sub-classed for a different UI class;  the application title is currently specified in DefaultUIModule - perhaps this should be moved to the ServletModule, as that has to be defined for each application.
-
-
----
-
-Fix [372](https://github.com/davidsowerby/krail/issues/372) Change validation API version
-
-This also removes the unwrap method of Krail's SimpleContext.
-
-
----
-
-Javadoc only
-
-
----
-
-Fix [370](https://github.com/davidsowerby/krail/issues/370) Scoped UI init order
-
-CurrentLocale was being set up from the current environment before the UI had been constructed - this only occurred when the UI deferred component construction to the doLayout method, as opposed to doing it in its own constructor.  The order has been changed in the ScopedUI.init() method so that locale changes do not happen until after the layout has been completed.
-
-
----
-
-DefaultUIModule added
-
-When a new application is being created, this enables the use of DefaultApplicationUi with reduced setup configuration
-
-
----
-
-Update README.md
-
----
----
-
-# [0.9.2](https://github.com/davidsowerby/krail/tree/0.9.2) (2015-04-20)
-
-## Summary
-
-- Released, see tag for version
-- Generated Release Notes
-- Updated version information
-- Fix [369](https://github.com/davidsowerby/krail/issues/369) Upgrade to Vaadin 7.4.4
-- Fix [301](https://github.com/davidsowerby/krail/issues/301) Database source for I18N patterns
-- See [301](https://github.com/davidsowerby/krail/issues/301) Interfaces for I18NPattern DAOs
-- Fix [360](https://github.com/davidsowerby/krail/issues/360) Fix [357](https://github.com/davidsowerby/krail/issues/357) Multiple persistence Units and persistence for Option
-- DAOs constructed, but no tests yet
-- SubPagePanel handling of Navigator initial state
-- Related to [362](https://github.com/davidsowerby/krail/issues/362), ServiceTest needs TestEventBusModule
-- Fix [366](https://github.com/davidsowerby/krail/issues/366) NPE from BasicForest.getChildren()
-- Fix [365](https://github.com/davidsowerby/krail/issues/365) DefaultErrorView message area made scrollable
-- Fix [362](https://github.com/davidsowerby/krail/issues/362) DefaultEventBusHandler throws RuntimeException
-- Fix [359](https://github.com/davidsowerby/krail/issues/359) Upgrade to Vaadin 7.4.3
-- Fix [360](https://github.com/davidsowerby/krail/issues/360) Multiple persistence units
-- See [357](https://github.com/davidsowerby/krail/issues/357) Changes to Option for persistence
-- Updated README for Guice 4
-
-
-## Issues closed
-
-### Fixes
-- [366](https://github.com/davidsowerby/krail/issues/366) BasicForest NPE when no children
- 
-
-### Enhancements
-- [362](https://github.com/davidsowerby/krail/issues/362) DefaultEventBusErrorHandler should throw exception
- 
-
-### Tasks
-- [301](https://github.com/davidsowerby/krail/issues/301) Database source for I18N
-- [357](https://github.com/davidsowerby/krail/issues/357) Persistence for Option
-- [359](https://github.com/davidsowerby/krail/issues/359) Vaadin 7.4.3
-- [360](https://github.com/davidsowerby/krail/issues/360) Multiple data sources + instances
-- [365](https://github.com/davidsowerby/krail/issues/365) Make error view scrollable
-- [369](https://github.com/davidsowerby/krail/issues/369) Upgrade to Vaadin 7.4.4
- 
-
-
-## Detail
-
-Released, see tag for version
-
----
-
-Generated Release Notes
-
-
----
-
-Updated version information
-
-
----
-
-Fix [369](https://github.com/davidsowerby/krail/issues/369) Upgrade to Vaadin 7.4.4
-
-
----
-
-Fix [301](https://github.com/davidsowerby/krail/issues/301) Database source for I18N patterns
-
-The BundleReader interface has an implementation for a database source (simply using the generic PatternDao to access data), which can be configured within the I18NModule to provide another i18N pattern source.
-
-
----
-
-See [301](https://github.com/davidsowerby/krail/issues/301) Interfaces for I18NPattern DAOs
-
-JPA implementation provided by [2](https://github.com/davidsowerby/krail-jpa/issues/2)
-
-
----
-
-Fix [360](https://github.com/davidsowerby/krail/issues/360) Fix [357](https://github.com/davidsowerby/krail/issues/357) Multiple persistence Units and persistence for Option
-
-The implementation of persistence is currently limited to JPA, through the krail-jpa library, but that does support multiple persistence units, identifiable by annotation.   Common generic DAO interfaces have been provided in core Krail to support alternative persistence sources as and when required.  (Some specifically for Option).     [5](https://github.com/davidsowerby/krail-jpa/issues/5) and [1](https://github.com/davidsowerby/krail-jpa/issues/1) provide the JPA implementations for these interfaces. Persistence sources may not be completely swappable, but changes required should be minimal.
-
-
----
-
-DAOs constructed, but no tests yet
-
-
----
-
-SubPagePanel handling of Navigator initial state
-
- Navigator may not have moved to a valid navigation state before the SubPagePanel.build() is called;  was failing because Navigator.getCurrentNode() was returning null.  The error was being hidden prior to [362](https://github.com/davidsowerby/krail/issues/362)
-
-
----
-
-Related to [362](https://github.com/davidsowerby/krail/issues/362), ServiceTest needs TestEventBusModule
-
-Re-thrown exceptions from the EventBusErrorHandler causing tests to fail incorrectly
-
-
----
-
-Fix [366](https://github.com/davidsowerby/krail/issues/366) NPE from BasicForest.getChildren()
-
-The underlying graph returns null when none found.  Now converted to an empty list
-
-
----
-
-Fix [365](https://github.com/davidsowerby/krail/issues/365) DefaultErrorView message area made scrollable
-
-
----
-
-Fix [362](https://github.com/davidsowerby/krail/issues/362) DefaultEventBusHandler throws RuntimeException
-
-Previously  was just logging an error, but that can hide failures.
-
-
----
-
-Fix [359](https://github.com/davidsowerby/krail/issues/359) Upgrade to Vaadin 7.4.3
-
-
----
-
-Fix [360](https://github.com/davidsowerby/krail/issues/360) Multiple persistence units
-
-DAOs provided to support multiple persistence units.  When combined with JPA support provided by [5](https://github.com/davidsowerby/krail-jpa/issues/5) the developer can support multiple JPA persistence units within an application.  DAOs are generic, and the basis for an entity specific DAO also provided.
-
-
----
-
-See [357](https://github.com/davidsowerby/krail/issues/357) Changes to Option for persistence
-
-Modified the OptionDao to enable the persistence related elements to be better supported by persistence libraries
-
-
----
-
-Updated README for Guice 4
-
-
----
----
-
-# [0.9.1](https://github.com/davidsowerby/krail/tree/0.9.1) (2015-03-21)
-
-## Summary
-
-- Released, see tag for version
-- Release Notes updates
-- Release notes and version.properties generated
-- Version update information
-- READEM updates
-- Added JProfiler to the README acknowledgements
-- Fix [257](https://github.com/davidsowerby/krail/issues/257) Sort order of UserNavigationMenu
-- Javadoc only
-- Added an application-provided id for event buses
-- Fix [347](https://github.com/davidsowerby/krail/issues/347) OptionCache configuration through OptionModule
-- Fix [250](https://github.com/davidsowerby/krail/issues/250) Acknowledgements added
-- Fix [324](https://github.com/davidsowerby/krail/issues/324) Intermittent test failure in ServiceTest
-- Fix [294](https://github.com/davidsowerby/krail/issues/294) refactor UIModule
-- Fix [353](https://github.com/davidsowerby/krail/issues/353) Vaadin 7.4.2
-- Fix [260](https://github.com/davidsowerby/krail/issues/260) Tomcat 8
-- Fix [152](https://github.com/davidsowerby/krail/issues/152) ProvidedCompile
-- Fix [38](https://github.com/davidsowerby/krail/issues/38) Dirty view handling
-- Fix [352](https://github.com/davidsowerby/krail/issues/352) Corrected scope
-
-
-## Issues closed
-
-### Fixes
-- [257](https://github.com/davidsowerby/krail/issues/257) NavTree and NavMenu sort differently
-- [260](https://github.com/davidsowerby/krail/issues/260) Fails on Tomcat 8
-- [324](https://github.com/davidsowerby/krail/issues/324) Time comparison failure - uk.q3c.krail.core.services.ServiceTest.monitorLogsStatusChange
-- [347](https://github.com/davidsowerby/krail/issues/347) OptionCache not picking up configuration
-- [352](https://github.com/davidsowerby/krail/issues/352) EventBusModule - scope of GlobalBus
- 
-
-### Tasks
-- [152](https://github.com/davidsowerby/krail/issues/152) providedCompile for javax.servlet
-- [250](https://github.com/davidsowerby/krail/issues/250) Acknowledge flag icons
-- [294](https://github.com/davidsowerby/krail/issues/294) UIModule content review
-- [353](https://github.com/davidsowerby/krail/issues/353) Upgrade to Vaadin 7.4.1
-- [38](https://github.com/davidsowerby/krail/issues/38) dirty view handling
- 
-
-
-## Detail
-
-Released, see tag for version
-
----
-
-Release Notes updates
-
-
----
-
-Release notes and version.properties generated
-
----
-
-Version update information
-
-
----
-
-READEM updates
-
-
----
-
-Added JProfiler to the README acknowledgements
-
-
----
-
-Fix [257](https://github.com/davidsowerby/krail/issues/257) Sort order of UserNavigationMenu
-
-The compareTo method was using the node label for comparison.  This has been corrected to use the collation key
-
-
----
-
-Javadoc only
-
-
----
-
-Added an application-provided id for event buses
-
-
----
-
-Fix [347](https://github.com/davidsowerby/krail/issues/347) OptionCache configuration through OptionModule
-
-
----
-
-Fix [250](https://github.com/davidsowerby/krail/issues/250) Acknowledgements added
-
-
----
-
-Fix [324](https://github.com/davidsowerby/krail/issues/324) Intermittent test failure in ServiceTest
-
-Corrected the use of LocalDateTime.now() in ServiceMonitor.serviceStatusChange() which was introducing a possibility of small, but incorrect, time differences
-
-
----
-
-Fix [294](https://github.com/davidsowerby/krail/issues/294) refactor UIModule
-
-Moved DefaultConverterFactory to a new module, DataModule
-Moved binding for UserStatusPanel to StandardComponentModule
-Renamed StandardComponentModule to DefaultComponentModule
-
-
----
-
-Fix [353](https://github.com/davidsowerby/krail/issues/353) Vaadin 7.4.2
-
-Ticket was for 7.4.1 but 7.4.2 has just been released.  Had to undo the fix of [152](https://github.com/davidsowerby/krail/issues/152), as it was causing mock to fail for VaadinSession.  Raised a new ticket [354](https://github.com/davidsowerby/krail/issues/354).
-rechecked and eliminated some 'force' statements in the Gradle ResolutionStrategy
-
-
----
-
-Fix [260](https://github.com/davidsowerby/krail/issues/260) Tomcat 8
-
-Was previously failing on Tomcat 8, but now works.  No specific action taken to fix it, but suspect it may have been earlier classpath version conflicts.  Updated README
-
-
----
-
-Fix [152](https://github.com/davidsowerby/krail/issues/152) ProvidedCompile
-
-Used the war plugin for providedCompile
-
-
----
-
-Fix [38](https://github.com/davidsowerby/krail/issues/38) Dirty view handling
-
-A ViewChangeRule provides an interception point for a Krail developer to apply logic to allow / disallow navigation to a new View.  Typically this would be used to check for a dirty view before allowing progress.  The default implementation always allows progression.
-
-
----
-
-Fix [352](https://github.com/davidsowerby/krail/issues/352) Corrected scope
-
-Added facilities to UIScope and VaadinSessionScope to verify whether they contain a specific instance.  Helps check Guice configuration.
-
 
 ---
 ---
