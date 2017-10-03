@@ -6,6 +6,7 @@
 
 ## Summary
 
+- Disabled merge to master
 - Update kaytee-plugin to 0.18.10.0
 - Update Release Notes
 - Readme update - versions for Vaadin 8 transition
@@ -39,6 +40,11 @@
 
 
 ## Detail
+
+Disabled merge to master
+
+
+---
 
 Update kaytee-plugin to 0.18.10.0
 
