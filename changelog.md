@@ -2,13 +2,60 @@
 # Change Log for krail
 
 
-# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail/tree/) (2017-10-03)
+# [0.12.0.1](https://github.com/davidsowerby/krail/tree/) (2017-10-03)
 
 ## Summary
 
-- Disabled merge to master
-- Update kaytee-plugin to 0.18.10.0
-- Update Release Notes
+- Updated version
+- Updated release notes
+- Merge branch 'vaadin7' into develop
+- Merge remote-tracking branch 'origin/master'
+- kaytee-plugin to 0.18.10.0
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated version
+
+
+---
+
+Updated release notes
+
+
+---
+
+Merge branch 'vaadin7' into develop
+
+# Conflicts:
+#	build.gradle
+
+
+---
+
+Merge remote-tracking branch 'origin/master'
+
+
+---
+
+kaytee-plugin to 0.18.10.0
+
+
+---
+---
+
+# [0.12.0.0](https://github.com/davidsowerby/krail/tree/0.12.0.0) (2017-09-19)
+
+## Summary
+
+- Merge branch 'kaytee'
+- Fix [633](https://github.com/davidsowerby/krail/issues/633) update kaytee-plugin to 0.18.9.0
+- Version to 0.12.0.0, to align with version policy in Readme
+- Update release notes
+- Bring version in line with policy defined in Readme
 - Readme update - versions for Vaadin 8 transition
 - Readme update - versions for Vaadin 8 transition
 - Update kaytee-plugin, Fix [631](https://github.com/davidsowerby/krail/issues/631) and Fix [622](https://github.com/davidsowerby/krail/issues/622)
@@ -28,6 +75,7 @@
 - [622](https://github.com/davidsowerby/krail/issues/622) KayTee build: Generate Change Log failed
 - [629](https://github.com/davidsowerby/krail/issues/629) Test failures after upgrade to Vaadin 8
 - [631](https://github.com/davidsowerby/krail/issues/631) Collaborators unable to build without API token
+- [633](https://github.com/davidsowerby/krail/issues/633) KayTee build: Merge to Master failed
  
 
 ### Enhancements
@@ -41,17 +89,26 @@
 
 ## Detail
 
-Disabled merge to master
+Merge branch 'kaytee'
+
+---
+
+Fix [633](https://github.com/davidsowerby/krail/issues/633) update kaytee-plugin to 0.18.9.0
 
 
 ---
 
-Update kaytee-plugin to 0.18.10.0
+Version to 0.12.0.0, to align with version policy in Readme
 
 
 ---
 
-Update Release Notes
+Update release notes
+
+
+---
+
+Bring version in line with policy defined in Readme
 
 
 ---
@@ -2120,203 +2177,6 @@ Corrections to Tutorial 07
 Update tutorial06.md
 
 Now  "tutorial.completed from krail.ini is unchanged as there is no value for it in moreConfig.ini" makes sense :)
-
----
----
-
-# [0.9.5](https://github.com/davidsowerby/krail/tree/0.9.5) (2015-06-14)
-
-## Summary
-
-- Released at version 0.9.5
-- Release notes and version.properties generated
-- Corrects to tests, and remove casts from DefaultApplicationUI
-- Updated version information
-- Tutorial updates
-- Fix [422](https://github.com/davidsowerby/krail/issues/422) NavTree and SplitPanel disappear when NavTree option deselected
-- Fix [423](https://github.com/davidsowerby/krail/issues/423) OptionPopup can be re-used
-- Fix [411](https://github.com/davidsowerby/krail/issues/411) Login status panel shows correct state
-- Fix [419](https://github.com/davidsowerby/krail/issues/419) Javadoc correction
-- Tutorial 06 update from review comment
-- Tutorial 07 complete
-- Fix [424](https://github.com/davidsowerby/krail/issues/424) Vaadin 7.4.8
-- Fix [421](https://github.com/davidsowerby/krail/issues/421) Subject and VaadinSession fixed
-- Updated acknowledgements in README
-- Tutorial 06 showConfig instead of loadConfig
-- Tutorial 06 completed
-- Tutorial 05 amended
-- Merge branch 'master' into develop
-- Readme points to docs at 0.9.4
-- Tutorial 05 completed (Options)
-- Fix [404](https://github.com/davidsowerby/krail/issues/404) Upgrade to Vaadin 7.4.7
-- Pointed to develop branch for Tutorial
-- Tutorial updates
-- Fix [410](https://github.com/davidsowerby/krail/issues/410) SubjectIdentifier handles null principal
-- Corrected Tutorial reference
-
-
-## Issues closed
-
-### Fixes
-- [410](https://github.com/davidsowerby/krail/issues/410) NPE from SubjectIdentifier when no subject principal
-- [411](https://github.com/davidsowerby/krail/issues/411) Login status panel not correct after logout
-- [421](https://github.com/davidsowerby/krail/issues/421) Shiro SecurityUtils.getSubject() mismatch with VaadinSession
-- [422](https://github.com/davidsowerby/krail/issues/422) optionNavTreeVisible=false in DefaultApplicationUI doesn't hide panel
-- [423](https://github.com/davidsowerby/krail/issues/423) Two optionPopup.popup on single view don't work
- 
-
-### Enhancements
-- [418](https://github.com/davidsowerby/krail/issues/418) StandardShiroModule improvements
- 
-
-### Tasks
-- [404](https://github.com/davidsowerby/krail/issues/404) Vaadin 7.4.7
-- [424](https://github.com/davidsowerby/krail/issues/424) Vaadin 7.4.8
- 
-
-### Documentation
-- [419](https://github.com/davidsowerby/krail/issues/419) Option permission javadoc
- 
-
-
-## Detail
-
-Released at version 0.9.5
-
----
-
-Release notes and version.properties generated
-
----
-
-Corrects to tests, and remove casts from DefaultApplicationUI
-
-
----
-
-Updated version information
-
-
----
-
-Tutorial updates
-
-
----
-
-Fix [422](https://github.com/davidsowerby/krail/issues/422) NavTree and SplitPanel disappear when NavTree option deselected
-
-The current solution requires the user to manually refresh the browser to activate changes to options.  Issue [426](https://github.com/davidsowerby/krail/issues/426) has been raised to look at making the changes immediate
-
-
----
-
-Fix [423](https://github.com/davidsowerby/krail/issues/423) OptionPopup can be re-used
-
-The same OptionPopup instance can be re-used for a different OptionContext
-
-
----
-
-Fix [411](https://github.com/davidsowerby/krail/issues/411) Login status panel shows correct state
-
-
----
-
-Fix [419](https://github.com/davidsowerby/krail/issues/419) Javadoc correction
-
-Tutorial typos
-
-
----
-
-Tutorial 06 update from review comment
-
-
----
-
-Tutorial 07 complete
-
-
----
-
-Fix [424](https://github.com/davidsowerby/krail/issues/424) Vaadin 7.4.8
-
-
----
-
-Fix [421](https://github.com/davidsowerby/krail/issues/421) Subject and VaadinSession fixed
-
-The MethodInterceptor implementations for all the Shiro annotations have been replaced in order to use SubjectProvider.get() instead of SecurityUtils.getSubject().  The ShiroAopModule is no longer used, and is replaced by the KrailShiroAopModule.
-
-SubjectProvider is an interface now, to overcome circular dependencies in Guice
-
-DefaultSubjectProvider now properly manages the relationship between VaadinSession and Subject.
-
-NotAUserException and NotAGuestException added to more clearly identify cause of authorisation failure, if required.  Handlers for both added, and incorproated into KrailErrorHandler.
-
-Fix [418](https://github.com/davidsowerby/krail/issues/418) StandardShiroModule is now DefaultShiroModule, and a fluent bindRealm() added
-
-
----
-
-Updated acknowledgements in README
-
-
----
-
-Tutorial 06 showConfig instead of loadConfig
-
-
----
-
-Tutorial 06 completed
-
-
----
-
-Tutorial 05 amended
-
-
----
-
-Merge branch 'master' into develop
-
-Conflicts:
-	README.md
-
-
----
-
-Readme points to docs at 0.9.4
-
----
-
-Tutorial 05 completed (Options)
-
-
----
-
-Fix [404](https://github.com/davidsowerby/krail/issues/404) Upgrade to Vaadin 7.4.7
-
-
----
-
-Pointed to develop branch for Tutorial
-
----
-
-Tutorial updates
-
-
----
-
-Fix [410](https://github.com/davidsowerby/krail/issues/410) SubjectIdentifier handles null principal
-
-
----
-
-Corrected Tutorial reference
 
 ---
 ---
