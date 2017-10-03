@@ -2,10 +2,12 @@
 # Change Log for krail
 
 
-# [0.12.0.0](https://github.com/davidsowerby/krail/tree/develop) (2017-09-19)
+# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail/tree/) (2017-10-03)
 
 ## Summary
 
+- Update kaytee-plugin to 0.18.10.0
+- Update Release Notes
 - Readme update - versions for Vaadin 8 transition
 - Readme update - versions for Vaadin 8 transition
 - Update kaytee-plugin, Fix [631](https://github.com/davidsowerby/krail/issues/631) and Fix [622](https://github.com/davidsowerby/krail/issues/622)
@@ -37,6 +39,16 @@
 
 
 ## Detail
+
+Update kaytee-plugin to 0.18.10.0
+
+
+---
+
+Update Release Notes
+
+
+---
 
 Readme update - versions for Vaadin 8 transition
 
