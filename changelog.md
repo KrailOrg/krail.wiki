@@ -6,6 +6,7 @@
 
 ## Summary
 
+- Fix [636](https://github.com/davidsowerby/krail/issues/636) MergeToMaster disabled - not required
 - Updated version
 - Updated release notes
 - Merge branch 'vaadin7' into develop
@@ -14,9 +15,18 @@
 
 
 ## Issues closed
-   None
+
+### Fixes
+- [636](https://github.com/davidsowerby/krail/issues/636) KayTee build: Merge to Master failed
+ 
+
 
 ## Detail
+
+Fix [636](https://github.com/davidsowerby/krail/issues/636) MergeToMaster disabled - not required
+
+
+---
 
 Updated version
 
