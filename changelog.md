@@ -2,77 +2,478 @@
 # Change Log for krail
 
 
-# [0.12.0.3](https://github.com/davidsowerby/krail/tree/) (2017-10-03)
+# [0.14.0.0](https://github.com/davidsowerby/krail/tree/) (2018-02-12)
 
 ## Summary
 
-- Fix [638](https://github.com/davidsowerby/krail/issues/638) Corrected version - yet again
-
-
-## Issues closed
-
-### Fixes
-- [638](https://github.com/davidsowerby/krail/issues/638) KayTee build: Tag failed
- 
-
-
-## Detail
-
-Fix [638](https://github.com/davidsowerby/krail/issues/638) Corrected version - yet again
-
-
----
----
-
-# [0.12.0.2](https://github.com/davidsowerby/krail/tree/0.12.0.2) (2017-10-03)
-
-## Summary
-
-- Fix [637](https://github.com/davidsowerby/krail/issues/637) Corrected version
-
-
-## Issues closed
-
-### Fixes
-- [637](https://github.com/davidsowerby/krail/issues/637) KayTee build: Tag failed
- 
-
-
-## Detail
-
-Fix [637](https://github.com/davidsowerby/krail/issues/637) Corrected version
-
-
----
----
-
-# [0.12.0.1](https://github.com/davidsowerby/krail/tree/0.12.0.1) (2017-10-03)
-
-## Summary
-
-- Fix [636](https://github.com/davidsowerby/krail/issues/636) MergeToMaster disabled - not required
-- Updated version
+- Updating documentation for release
+- Added getter for localeCombo in DefaultApplicationUI for testing
+- Fix [667](https://github.com/davidsowerby/krail/issues/667) LocaleSelector is used more as a data provider, with the combo provided to it.  This means the combo is visible to the ComponentIdGenerator
+- FormsModule removed, Validator set up moved to KrailValidationModule
+- Added new dev guide page to documentation index
+- Documenting Functional Test Support
+- Fix [645](https://github.com/davidsowerby/krail/issues/645) Integrated EasyBinder addon to provide Validation and basic Form support
+- Updated glossary to properly describe use of terms susch as fragment, and route.  see [657](https://github.com/davidsowerby/krail/issues/657)
+- Removed test (should be with functional test support)
+- Added EasyBinder to build
+- Moved functional test support to testapp
+- Restructured ViewElement and PageElement to a common CompositeElement.  PageObjectGenerator generation of custom objects corrected parameter
+- RouteMap as a distinct identity, so that it can be exported to JSON.  Functions for JSON export and import provided for it.
+- Renamed MenuElement to MenuBarElement for consistency with Vaadin component names
+- FunctionalTestSupport restructured, more future proof, and easier to lookup a view and page id from a route
+- MenuElement added
+- LogInOut tests successfully using generated page objects
+- Transfer of id corrected for CustomObject .  Moved common elements into Krail core
+- PageObject generation completed
+- Ensures class names as recorded by the ComponentIdGenerator do not include "$$" if their object have been enhanced by Guice
+- FunctionalTestSupport creates a model of URL fragment to View, and mapping of component ids.  Mapping of component ids also for UI
+- revised ComponentIdGenerator to drill down by default, and also to always assign when drill-down is true
+- Found and removed more hardcoded component ids
+- Disabled failing test (see #652)
+- Added toString() to NavigationState
+- Component ids generated automatically and removed hardcoded setId from views
+- BindingManager allows overriding SitemapModule and ServicesModule
+- Sitemap bind methods changed to protected
+- Non-breaking changes to LoginView in support of functional testing.  Kotlin updated
+- DefaultUserNavigationTree.afterViewChange uses event data in place of retrieving current node.  Tests added/amended
+- Corrected test
+- Fix [656](https://github.com/davidsowerby/krail/issues/656) Correctly handles change to URI through the browser address bar
+- Fix [648](https://github.com/davidsowerby/krail/issues/648) FileResource appears not to work under Vaadin 8, using ThemeResource instead, see Vaadin [issue](https://github.com/vaadin/framework/issues/9041)
+- Fix [647](https://github.com/davidsowerby/krail/issues/647) Replaced missing bus subscribes
+- LocaleSelection re-written.  Test app runs but has some bugs.
+- Removed redundant ConverterFactory in test.  All references to Vaadin 7 noow gone, and compatibility server removed from build.gradle
+- Removed deprecated messageIn from PushMessageRouter
+- Label instances to Vaadin 8
+- Removed use of call to deprecated NavigationState.addParameter
+- Update to uk.q3c.krail:krail-persist-api:0.14.0.0  This removes VaadinContainerProvider (Container not used in Vaadin 8)
+- SourceTreeWrapper_VaadinTree to Vaadin 8 Tree
+- Removed deprecated get.... methods from BusProviders
+- DefaultUserNavigationTree uses Vaadin 8 Tree
+- BeanValidator also removed to enable quicker move to Vaadin 8.  See [645](https://github.com/davidsowerby/krail/issues/645)
+- `BeanFieldGroup` and its associated classes have been removed completely.
+- Kotlin to 1.2.10
+- Replace reference to Vaadin 7 Property in {javadoc}
+- Removed all references to Container from Option code - also removed from krail-option-api
+- Removed VaadinOptionSource, and experimental sys admin pages which used it.  No real value in these experimental items
+- LocaleContainer acts as a builder for Vaadin 8 data model, and returns a ListDataProvider
+- Removed I18N support for Vaadin 7 Table
+- Vaadin 8.2.0 Slight change to handling of Notification
+- Vaadin 8.1.5
+- Vaadin 7 Grid replaced by Vaadin 8.  I18NAnnotationProcessor no longer supports the version 7 Grid
+- Javadoc only.  Replaced reference to deprecated MessageFormat
+- Page.UriFragmentChangedListener replaced by Page.PopStateListener.  Mainly affects Navigator
+- References to Property interface replaced
+- Replaced internal deprecated calls
+- Fix [587](https://github.com/davidsowerby/krail/issues/587) EventBus API provided by library eventbus-api.  Fix [643](https://github.com/davidsowerby/krail/issues/643) Implementation independent EventBus
+- Updated to latest Option, which uses OptionChangeMessage via the eventBus in place of callback.  Option 'test' package was renamed 'mock'
+- OptionBinder wraps Vaadin 8 binder to create OptionPopup.  ConverterFactory removed from where no longer used
+- Components to Vaadin 8
+- Typos correction
+- @Value annotation does not work on Label now.  Label does not implement HasValue (replacement for Property) - TextField used for testing instead
+- Various standard components to Vaadin 8
+- NavigationButtonPanel has all Vaadin 8 components
+- DefaultI18NProcessor handles both Vaadin 7 and 8 Grids
+- version to 0.14.0.0
 - Updated release notes
-- Merge branch 'vaadin7' into develop
-- Merge remote-tracking branch 'origin/master'
-- kaytee-plugin to 0.18.10.0
 
 
 ## Issues closed
 
 ### Fixes
-- [636](https://github.com/davidsowerby/krail/issues/636) KayTee build: Merge to Master failed
+- [647](https://github.com/davidsowerby/krail/issues/647) Log in / out only partially working
+- [648](https://github.com/davidsowerby/krail/issues/648) Icons missing from LocaleSelector
+- [656](https://github.com/davidsowerby/krail/issues/656) Browser back causes error
+- [667](https://github.com/davidsowerby/krail/issues/667) LocaleSelector is not getting an id
+ 
+
+### Enhancements
+- [587](https://github.com/davidsowerby/krail/issues/587) Split EventBusModule
+ 
+
+### Tasks
+- [643](https://github.com/davidsowerby/krail/issues/643) Migrate to independent EventBus API
  
 
 
 ## Detail
 
-Fix [636](https://github.com/davidsowerby/krail/issues/636) MergeToMaster disabled - not required
+Updating documentation for release
 
 
 ---
 
-Updated version
+Added getter for localeCombo in DefaultApplicationUI for testing
+
+
+---
+
+Fix [667](https://github.com/davidsowerby/krail/issues/667) LocaleSelector is used more as a data provider, with the combo provided to it.  This means the combo is visible to the ComponentIdGenerator
+
+
+---
+
+FormsModule removed, Validator set up moved to KrailValidationModule
+
+
+---
+
+Added new dev guide page to documentation index
+
+
+---
+
+Documenting Functional Test Support
+
+
+---
+
+Fix [645](https://github.com/davidsowerby/krail/issues/645) Integrated EasyBinder addon to provide Validation and basic Form support
+
+FormsModule provides an instance of javax.validation.Validator, configured to use `KrailInterpolator`.  The `EasyBinder` class uses that to construct instances of binder provided by the EasyBinder addon
+
+
+---
+
+Updated glossary to properly describe use of terms susch as fragment, and route.  see [657](https://github.com/davidsowerby/krail/issues/657)
+
+
+---
+
+Removed test (should be with functional test support)
+
+
+---
+
+Added EasyBinder to build
+
+
+---
+
+Moved functional test support to testapp
+
+
+---
+
+Restructured ViewElement and PageElement to a common CompositeElement.  PageObjectGenerator generation of custom objects corrected parameter
+
+
+---
+
+RouteMap as a distinct identity, so that it can be exported to JSON.  Functions for JSON export and import provided for it.
+
+This assists with: see [1](https://github.com/davidsowerby/krail-functest/issues/1)
+
+
+---
+
+Renamed MenuElement to MenuBarElement for consistency with Vaadin component names
+
+
+---
+
+FunctionalTestSupport restructured, more future proof, and easier to lookup a view and page id from a route
+
+
+---
+
+MenuElement added
+
+
+---
+
+LogInOut tests successfully using generated page objects
+
+
+---
+
+Transfer of id corrected for CustomObject .  Moved common elements into Krail core
+
+
+---
+
+PageObject generation completed
+
+
+---
+
+Ensures class names as recorded by the ComponentIdGenerator do not include "$$" if their object have been enhanced by Guice
+
+
+---
+
+FunctionalTestSupport creates a model of URL fragment to View, and mapping of component ids.  Mapping of component ids also for UI
+
+
+---
+
+revised ComponentIdGenerator to drill down by default, and also to always assign when drill-down is true
+
+
+---
+
+Found and removed more hardcoded component ids
+
+
+---
+
+Disabled failing test (see #652)
+
+
+---
+
+Added toString() to NavigationState
+
+
+---
+
+Component ids generated automatically and removed hardcoded setId from views
+
+Corrected documentation headings - spacing was incorrect for Markdown
+
+
+---
+
+BindingManager allows overriding SitemapModule and ServicesModule
+
+
+---
+
+Sitemap bind methods changed to protected
+
+
+---
+
+Non-breaking changes to LoginView in support of functional testing.  Kotlin updated
+
+
+---
+
+DefaultUserNavigationTree.afterViewChange uses event data in place of retrieving current node.  Tests added/amended
+
+Added test for correct expansion of DefaultUserNavigationTree node in response to URI change
+Corrected LocaleContainerTest - a ThemeResource is always returned by the IconGenerator
+{{javadoc}} corrected reference in class javadoc
+
+
+---
+
+Corrected test
+
+
+---
+
+Fix [656](https://github.com/davidsowerby/krail/issues/656) Correctly handles change to URI through the browser address bar
+
+Vaadin 8 deprecated UriFragmentChangedEvent to Page.PopStateEvent.  The PopStateEvent contains the full URI, as opposed to the URI fragment previously carried by UriFragmentChangedEvent.
+
+URIFragmentHandler.navigationState(URI uri) added
+
+Some corrections made to the misuse of "URI" where it should have been "fragment" - see [657](https://github.com/davidsowerby/krail/issues/657)
+
+
+---
+
+Fix [648](https://github.com/davidsowerby/krail/issues/648) FileResource appears not to work under Vaadin 8, using ThemeResource instead, see Vaadin [issue](https://github.com/vaadin/framework/issues/9041)
+
+
+---
+
+Fix [647](https://github.com/davidsowerby/krail/issues/647) Replaced missing bus subscribes
+
+Change to Auto Subscription meant some @SessionBus subscriptions were missing
+Also see [651](https://github.com/davidsowerby/krail/issues/651), a comment describes attempt to do a quick fix and got "UIScopeException: UI and uiKey are null" - that has been fixed, bus migration will need to be a bit more thoughtful
+
+
+---
+
+LocaleSelection re-written.  Test app runs but has some bugs.
+
+LocaleContainer becomes an interface and implementation (DefaultLocaleContainer) re-written.  DefaultLocaleSelector modified to attach container after its containing View has completed building. The new container was accessing the UI before the UI was ready.  KrailI18NModule contains new bindings and that caused a lot of tests to need updating.  OptionTestBase moved from src to test folder.
+
+New tests (and some modified tests) using Kotlin with Kluent.
+
+
+---
+
+Removed redundant ConverterFactory in test.  All references to Vaadin 7 noow gone, and compatibility server removed from build.gradle
+
+
+---
+
+Removed deprecated messageIn from PushMessageRouter
+
+
+---
+
+Label instances to Vaadin 8
+
+
+---
+
+Removed use of call to deprecated NavigationState.addParameter
+
+
+---
+
+Update to uk.q3c.krail:krail-persist-api:0.14.0.0  This removes VaadinContainerProvider (Container not used in Vaadin 8)
+
+Large number of tests modified to use InMemoryModule directly, as without containers, there is no need for a VaadinInMemoryModule
+
+
+---
+
+SourceTreeWrapper_VaadinTree to Vaadin 8 Tree
+
+
+---
+
+Removed deprecated get.... methods from BusProviders
+
+
+---
+
+DefaultUserNavigationTree uses Vaadin 8 Tree
+
+
+---
+
+BeanValidator also removed to enable quicker move to Vaadin 8.  See [645](https://github.com/davidsowerby/krail/issues/645)
+
+
+---
+
+`BeanFieldGroup` and its associated classes have been removed completely.
+
+This attempt at support for Forms has been dropped from this release, so that dependencies on Vaadin 7 can be completely removed. Forms support will be redeveloped and re-instated as a priority - possibly using Vaadin addons [EasyBinder](https://vaadin.com/directory/component/easybinder) and/or [Viritin](https://vaadin.com/directory/component/viritin), though that has yet to be decided.
+
+
+---
+
+Kotlin to 1.2.10
+
+
+---
+
+Replace reference to Vaadin 7 Property in {javadoc}
+
+
+---
+
+Removed all references to Container from Option code - also removed from krail-option-api
+
+
+---
+
+Removed VaadinOptionSource, and experimental sys admin pages which used it.  No real value in these experimental items
+
+
+---
+
+LocaleContainer acts as a builder for Vaadin 8 data model, and returns a ListDataProvider
+
+
+---
+
+Removed I18N support for Vaadin 7 Table
+
+
+---
+
+Vaadin 8.2.0 Slight change to handling of Notification
+
+
+---
+
+Vaadin 8.1.5
+
+
+---
+
+Vaadin 7 Grid replaced by Vaadin 8.  I18NAnnotationProcessor no longer supports the version 7 Grid
+
+
+---
+
+Javadoc only.  Replaced reference to deprecated MessageFormat
+
+
+---
+
+Page.UriFragmentChangedListener replaced by Page.PopStateListener.  Mainly affects Navigator
+
+
+---
+
+References to Property interface replaced
+
+
+---
+
+Replaced internal deprecated calls
+
+
+---
+
+Fix [587](https://github.com/davidsowerby/krail/issues/587) EventBus API provided by library eventbus-api.  Fix [643](https://github.com/davidsowerby/krail/issues/643) Implementation independent EventBus
+
+Library eventbus-mbassador provides implementation.  MessageBus replaces MessageBusProvider.  Changes to tests made to accommodate design change.  One mysterious change needed to Option_IntegrationTest.write_to_Cache_invalidate(), which required the very last assertions changing from:
+
+```
+assertThat(actualHigh).isNotNull();
+assertThat(actualLow).isNotNull();
+```
+To
+```
+assertThat(actualHigh).isNotPresent();
+assertThat(actualLow).isNotPresent();
+```
+
+THe new version makes sense, but unclear how the test could have worked before
+
+
+---
+
+Updated to latest Option, which uses OptionChangeMessage via the eventBus in place of callback.  Option 'test' package was renamed 'mock'
+
+
+---
+
+OptionBinder wraps Vaadin 8 binder to create OptionPopup.  ConverterFactory removed from where no longer used
+
+
+---
+
+Components to Vaadin 8
+
+
+---
+
+Typos correction
+
+
+---
+
+@Value annotation does not work on Label now.  Label does not implement HasValue (replacement for Property) - TextField used for testing instead
+
+
+---
+
+Various standard components to Vaadin 8
+
+
+---
+
+NavigationButtonPanel has all Vaadin 8 components
+
+
+---
+
+DefaultI18NProcessor handles both Vaadin 7 and 8 Grids
+
+
+---
+
+version to 0.14.0.0
 
 
 ---
@@ -81,35 +482,15 @@ Updated release notes
 
 
 ---
-
-Merge branch 'vaadin7' into develop
-
-# Conflicts:
-#	build.gradle
-
-
 ---
 
-Merge remote-tracking branch 'origin/master'
-
-
----
-
-kaytee-plugin to 0.18.10.0
-
-
----
----
-
-# [0.12.0.0](https://github.com/davidsowerby/krail/tree/0.12.0.0) (2017-09-19)
+# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail/tree/0.13.0.0-v7compat+1) (2017-10-03)
 
 ## Summary
 
-- Merge branch 'kaytee'
-- Fix [633](https://github.com/davidsowerby/krail/issues/633) update kaytee-plugin to 0.18.9.0
-- Version to 0.12.0.0, to align with version policy in Readme
-- Update release notes
-- Bring version in line with policy defined in Readme
+- Disabled merge to master
+- Update kaytee-plugin to 0.18.10.0
+- Update Release Notes
 - Readme update - versions for Vaadin 8 transition
 - Readme update - versions for Vaadin 8 transition
 - Update kaytee-plugin, Fix [631](https://github.com/davidsowerby/krail/issues/631) and Fix [622](https://github.com/davidsowerby/krail/issues/622)
@@ -129,7 +510,6 @@ kaytee-plugin to 0.18.10.0
 - [622](https://github.com/davidsowerby/krail/issues/622) KayTee build: Generate Change Log failed
 - [629](https://github.com/davidsowerby/krail/issues/629) Test failures after upgrade to Vaadin 8
 - [631](https://github.com/davidsowerby/krail/issues/631) Collaborators unable to build without API token
-- [633](https://github.com/davidsowerby/krail/issues/633) KayTee build: Merge to Master failed
  
 
 ### Enhancements
@@ -143,26 +523,17 @@ kaytee-plugin to 0.18.10.0
 
 ## Detail
 
-Merge branch 'kaytee'
-
----
-
-Fix [633](https://github.com/davidsowerby/krail/issues/633) update kaytee-plugin to 0.18.9.0
+Disabled merge to master
 
 
 ---
 
-Version to 0.12.0.0, to align with version policy in Readme
+Update kaytee-plugin to 0.18.10.0
 
 
 ---
 
-Update release notes
-
-
----
-
-Bring version in line with policy defined in Readme
+Update Release Notes
 
 
 ---
@@ -1415,6 +1786,822 @@ Fix [493](https://github.com/davidsowerby/krail/issues/493) update org.reflectio
 
 Amended README.  Tutorial 'latest' not building, yet master does
 
+
+---
+---
+
+# [0.9.7](https://github.com/davidsowerby/krail/tree/0.9.7) (2015-12-30)
+
+## Summary
+
+- Released at version 0.9.7
+- Release notes and version.properties generated
+- Updated version and version description
+- Demo removed from the build
+- Tutorial is now complete and Dev Guide material migrated
+- Fix [491](https://github.com/davidsowerby/krail/issues/491) Dependency parameter 'required' changed to 'optional'
+- Fix [395](https://github.com/davidsowerby/krail/pull/395) Manual merge of Eclipse chapter
+- Fix [486](https://github.com/davidsowerby/krail/issues/486) Corrected navigation response to invalid URI
+- Fix [488](https://github.com/davidsowerby/krail/issues/488) Service with state INITIAL cannot be stopped or failed
+- Fix [489](https://github.com/davidsowerby/krail/issues/489) ScopedUI unregisters from Broadcaster
+- Fix [490](https://github.com/davidsowerby/krail/issues/490) Push added as part of standard build
+- Fix [484](https://github.com/davidsowerby/krail/issues/484) @Dependency in SitemapService replaced
+- Fix [485](https://github.com/davidsowerby/krail/issues/485) Use event bus providers
+- Corrected Tutorial index
+- Tutorial for Vaadin Push completed
+- Tutorial file names changed to names instead of numbers
+- Services tutorial complete
+- EventBus tutorial complete.
+- Javadoc updates only
+- Fix [482](https://github.com/davidsowerby/krail/issues/482) Vaadin 7.5.10
+- Fix [483](https://github.com/davidsowerby/krail/pull/483) Acknowledgements
+- Tutorial 11 (Guice scopes) added
+- typos in tutorial01
+- Fix [480](https://github.com/davidsowerby/krail/issues/480) Using Guice to define Service dependencies
+- Fix [478](https://github.com/davidsowerby/krail/issues/478) Vaadin 7.5.9
+- Fix [240](https://github.com/davidsowerby/krail/issues/240) Services redesigned
+- Fix [477](https://github.com/davidsowerby/krail/issues/477) Vaadin 7.5.8
+- Fix [468](https://github.com/davidsowerby/krail/issues/468) Merge AbstractService & AbstractServiceI18N
+- Fix [474](https://github.com/davidsowerby/krail/issues/474) Vaadin 7.5.7
+- Fix [465](https://github.com/davidsowerby/krail/issues/465) Change to MkDocs index file
+- Update README
+- Update README
+
+
+## Issues closed
+
+### Pull Requests
+- [395](https://github.com/davidsowerby/krail/pull/395) elipse ide
+- [483](https://github.com/davidsowerby/krail/pull/483) Update README.md
+ 
+
+### Fixes
+- [486](https://github.com/davidsowerby/krail/issues/486) Error 500 instead of Invalid URI
+- [488](https://github.com/davidsowerby/krail/issues/488) Service INITIAL to STOPPED
+- [489](https://github.com/davidsowerby/krail/issues/489) DefaultBroadcaster holds strong UI references
+- [490](https://github.com/davidsowerby/krail/issues/490) Push in build file not valid
+ 
+
+### Enhancements
+- [240](https://github.com/davidsowerby/krail/issues/240) Loop detection for @Dependency
+- [466](https://github.com/davidsowerby/krail/issues/466) ServicesMonitor to be active
+- [473](https://github.com/davidsowerby/krail/issues/473) Remove need for start up logic in specific services
+- [491](https://github.com/davidsowerby/krail/issues/491) @Dependency annotation params not consistent
+ 
+
+### Tasks
+- [102](https://github.com/davidsowerby/krail/issues/102) i18N documentation
+- [111](https://github.com/davidsowerby/krail/issues/111) Document I18N in tables
+- [112](https://github.com/davidsowerby/krail/issues/112) Document I18N in Tutorial
+- [168](https://github.com/davidsowerby/krail/issues/168) Re-write tutorial
+- [465](https://github.com/davidsowerby/krail/issues/465) MkDocs change format in mkdocs.yml file
+- [468](https://github.com/davidsowerby/krail/issues/468) Merge AbstractService & AbstractServiceI18N
+- [469](https://github.com/davidsowerby/krail/issues/469) Standardise composite Service.Status and make public
+- [474](https://github.com/davidsowerby/krail/issues/474) Vaadin 7.5.7
+- [477](https://github.com/davidsowerby/krail/issues/477) Vaadin 7.5.8
+- [478](https://github.com/davidsowerby/krail/issues/478) Vaadin 7.5.9
+- [480](https://github.com/davidsowerby/krail/issues/480) Use Guice to specify dependencies
+- [482](https://github.com/davidsowerby/krail/issues/482) Vaadin 7.5.10
+- [484](https://github.com/davidsowerby/krail/issues/484) Remove @Dependency from SitemapService
+- [485](https://github.com/davidsowerby/krail/issues/485) DefaultServicesMonitor to use GlobalBusProvider
+ 
+
+### Documentation
+- [102](https://github.com/davidsowerby/krail/issues/102) i18N documentation
+- [111](https://github.com/davidsowerby/krail/issues/111) Document I18N in tables
+- [112](https://github.com/davidsowerby/krail/issues/112) Document I18N in Tutorial
+- [168](https://github.com/davidsowerby/krail/issues/168) Re-write tutorial
+- [262](https://github.com/davidsowerby/krail/issues/262) Complete Refining User Navigation
+- [320](https://github.com/davidsowerby/krail/issues/320) Example ValidationKeys
+- [331](https://github.com/davidsowerby/krail/issues/331) Update Option documentation
+- [332](https://github.com/davidsowerby/krail/issues/332) Document user hierarchies
+ 
+
+
+## Detail
+
+Released at version 0.9.7
+
+---
+
+Release notes and version.properties generated
+
+---
+
+Updated version and version description
+
+
+---
+
+Demo removed from the build
+
+
+---
+
+Tutorial is now complete and Dev Guide material migrated
+
+Close [332](https://github.com/davidsowerby/krail/issues/332)
+Close [331](https://github.com/davidsowerby/krail/issues/331)
+Close [320](https://github.com/davidsowerby/krail/issues/320)
+Close [262](https://github.com/davidsowerby/krail/issues/262)
+Close [168](https://github.com/davidsowerby/krail/issues/168)
+Close [112](https://github.com/davidsowerby/krail/issues/112)
+Close [111](https://github.com/davidsowerby/krail/issues/111)
+Close [102](https://github.com/davidsowerby/krail/issues/102)
+
+
+---
+
+Fix [491](https://github.com/davidsowerby/krail/issues/491) Dependency parameter 'required' changed to 'optional'
+
+Devguide files changed to meaningful names and references corrected
+
+
+---
+
+Fix [395](https://github.com/davidsowerby/krail/pull/395) Manual merge of Eclipse chapter
+
+
+---
+
+Fix [486](https://github.com/davidsowerby/krail/issues/486) Corrected navigation response to invalid URI
+
+Handling of invalid URI moved from KrailErrorHandler to InvalidURIHandler injected directly into Navigator.  Binding for  InvalidURIHandler (formerly  InvalidURIExceptionHandler) moved to NavigationModule
+
+
+---
+
+Fix [488](https://github.com/davidsowerby/krail/issues/488) Service with state INITIAL cannot be stopped or failed
+
+reset() added to Service (changes state from a stopped or failed state to INITIAL)
+
+
+---
+
+Fix [489](https://github.com/davidsowerby/krail/issues/489) ScopedUI unregisters from Broadcaster
+
+Unregistered before it completes detach()
+
+
+---
+
+Fix [490](https://github.com/davidsowerby/krail/issues/490) Push added as part of standard build
+
+Plus minor corrections to tutorial.
+
+
+---
+
+Fix [484](https://github.com/davidsowerby/krail/issues/484) @Dependency in SitemapService replaced
+
+Replaced with Guice-specified dependency, ApplicationConfigurationService no longer injected
+
+
+---
+
+Fix [485](https://github.com/davidsowerby/krail/issues/485) Use event bus providers
+
+Replaced all cases of @UIBus, @SessionBus and @GlobalBus annotated constructor parameters with UOIBusProvider, SessionBusProvider and GlobalBusProvider
+
+
+---
+
+Corrected Tutorial index
+
+
+---
+
+Tutorial for Vaadin Push completed
+
+Corrected file names
+
+
+---
+
+Tutorial file names changed to names instead of numbers
+
+
+---
+
+Services tutorial complete
+
+
+---
+
+EventBus tutorial complete.
+
+Plus minor Tutorial amends
+
+
+---
+
+Javadoc updates only
+
+
+---
+
+Fix [482](https://github.com/davidsowerby/krail/issues/482) Vaadin 7.5.10
+
+
+---
+
+Fix [483](https://github.com/davidsowerby/krail/pull/483) Acknowledgements
+
+Manual merge and update
+
+
+---
+
+Tutorial 11 (Guice scopes) added
+
+
+---
+
+typos in tutorial01
+
+
+---
+
+Fix [480](https://github.com/davidsowerby/krail/issues/480) Using Guice to define Service dependencies
+
+Design reworked again - design of [478](https://github.com/davidsowerby/krail/issues/478) did not work well with using Guice to define dependencies.  Now possible to define dependencies using annotations or Guice or any combination of them.  Service classes are represented using a ServiceKey to avoid problems with class names changing when enhanced by AOP (or any other enhancer).
+
+Global, Session and UI BusProviders remove risk of annotated constructor paramenters being overriden by an event bus of the wrong scope.
+
+ServiceController replaced by ServicesModel.  Although not implemented it would be perfectly possible to change dependencies or dependency types at run time by manipulating the ServiceModel
+
+
+---
+
+Fix [478](https://github.com/davidsowerby/krail/issues/478) Vaadin 7.5.9
+
+
+---
+
+Fix [240](https://github.com/davidsowerby/krail/issues/240) Services redesigned
+
+Major rework of Services and the management of dependencies between them.
+
+Fix [473](https://github.com/davidsowerby/krail/issues/473) ```AbstractService``` provides more robust handling of state changes, making sub-classing simpler.
+Fix [466](https://github.com/davidsowerby/krail/issues/466) ServicesController added for active intervention (starting / stopping services), while ```ServiceMonitor``` stays passive
+Fix [469](https://github.com/davidsowerby/krail/issues/469) Service.State defined in the Service interface, along with helper methods
+
+Configuration of dependencies can still be applied using @Dependency, but requires implementing ```ServiceUsingDependencyAnnotation```
+Dependencies can now also be configured through Guice.
+
+The lifecycle now includes transitional states of STARTING and STOPPING.
+
+
+---
+
+Fix [477](https://github.com/davidsowerby/krail/issues/477) Vaadin 7.5.8
+
+
+---
+
+Fix [468](https://github.com/davidsowerby/krail/issues/468) Merge AbstractService & AbstractServiceI18N
+
+AbstractService provides I18N name and description
+@Dependency requiredAtStart=false behaviour clarified, and tests amended.  This setting makes the dependency optional.
+ClassnameUtils renamed ClassNameUtils
+ServiceUtils removed- functionality is in ClassNameUtils
+
+
+---
+
+Fix [474](https://github.com/davidsowerby/krail/issues/474) Vaadin 7.5.7
+
+Upgrade to Vaadin 7.5.7
+
+
+---
+
+Fix [465](https://github.com/davidsowerby/krail/issues/465) Change to MkDocs index file
+
+MkDocs have updated their file format for mkdocs.yml
+
+
+---
+
+Update README
+
+
+---
+
+Update README
+
+
+---
+---
+
+# [0.9.6](https://github.com/davidsowerby/krail/tree/0.9.6) (2015-08-09)
+
+## Summary
+
+- Released at version 0.9.6
+- Release notes and version.properties generated
+- Pre-release - update version descriptions and version properties
+- Tutorial step 09 completed
+- Tutorial step 08a verified and updated
+- Tutorial step 08 verified and updated
+- Tutorial step 07 verified
+- Tutorial step 06 verified and updated
+- Tutorial step 05 verified and updated
+- Tutorial step 04 verified
+- Tutorial step 03 verified
+- Tutorial step 02 verified
+- Tutorial step 01 verified
+- Fix [455](https://github.com/davidsowerby/krail/issues/455) Vaadin 7.5.3
+- Fix [454](https://github.com/davidsowerby/krail/issues/454) String conversion provided for all core Option data types
+- Fix [449](https://github.com/davidsowerby/krail/issues/449) Vaadin 7.5.2
+- Fix [452](https://github.com/davidsowerby/krail/issues/452) Shiro 1.2.4
+- Fix [450](https://github.com/davidsowerby/krail/issues/450) Pattern and Option defaults
+- Fix [447](https://github.com/davidsowerby/krail/issues/447) Tutorial updated
+- Fix [448](https://github.com/davidsowerby/krail/issues/448) InMemory option dao available by default
+- Fix [446](https://github.com/davidsowerby/krail/issues/446) InMemoryBundleReader and Writer implemented by default
+- Fix [444](https://github.com/davidsowerby/krail/issues/444) Removed @Singleton from DefaultOptionSource
+- Fix [432](https://github.com/davidsowerby/krail/issues/432) Validation keys added to export
+- See [432](https://github.com/davidsowerby/krail/issues/432) Export keys added to PatternUtility
+- Fix [439](https://github.com/davidsowerby/krail/issues/439) Vaadin 7.5.1
+- Fix [377](https://github.com/davidsowerby/krail/issues/377) Removed FileSitemap
+- refactoring krail-jpa
+- IDE incorrectly removing "unnecessary" cast.  Using explicit intermediate variable to overcome
+- See [14](https://github.com/davidsowerby/krail-jpa/issues/14) Pattern persistence separated from Option
+- OptionModule active source set by default
+- See [12](https://github.com/davidsowerby/krail-jpa/issues/12)  OptionDao.write returns saved entity
+- Separated OptionContainer from Pattern
+- Fix [438](https://github.com/davidsowerby/krail/issues/438) OptionPopup scrolls
+- OptionView shows active and selected options sources
+- CombinedContainerProvider added, enables a single point of selection for Option or Pattern containers.  Use with caution
+- InMemoryContainer added.  ContainerType move to krail core from krail-jpa
+- VaadinContainerProvider returns DefaultJpaContainerProvider with correct EntityManagerProvider injected
+- Dynamic selection of OptionDao  (see #434) and PatternDao (see #435)
+- Fix [433](https://github.com/davidsowerby/krail/issues/433) Vaadin 7.5.0
+- Tutorial update for use of @CoreDao
+- Persistence Integration and JPA  improvements
+- Changed Person<Integer,Integer> to Person<Long,Integer>  to use with StandardJPADao
+- Tutorial 08a complete
+- Javadoc only
+- PatternDao binding moved to I18NModule
+- Additional debug statements in DefaultI18NFiledScanner, no code changes
+- Default PatternDao added
+- Tests added, no changes needed
+- Tutorial 08a standard components done
+- Javadoc only
+- Tutorial 08 completed
+- Separated InMemoryPatternStrore, Singleton scoped
+- Added cleanup() to clearCache() methods for immediacy
+- Tutorial 08 additions
+- I18N integration improvements
+- Fix [429](https://github.com/davidsowerby/krail/issues/429)  Fluent methods in I18NModule
+- See [429](https://github.com/davidsowerby/krail/issues/429) I18NModule changes
+- Tutorial 08 single language only
+- Tutorial 02 - removed creation of Caption, it is not used until Tutorial 08
+- Merge remote-tracking branch 'origin/master'
+- Tutorial 08 started
+- Merge pull request [427](https://github.com/davidsowerby/krail/pull/427) from Odhrean/develop
+- Corrections to Tutorial 07
+- Update tutorial06.md
+
+
+## Issues closed
+
+### Fixes
+- [438](https://github.com/davidsowerby/krail/issues/438) OptionPopup not scrollable
+- [448](https://github.com/davidsowerby/krail/issues/448) OptionDao not valid with zero config
+ 
+
+### Enhancements
+- [377](https://github.com/davidsowerby/krail/issues/377) Remove File based sitemap loader 
+- [429](https://github.com/davidsowerby/krail/issues/429) fluent supportedLocale() & defaultLocale() in I18NModule
+- [432](https://github.com/davidsowerby/krail/issues/432) Export I18NKeys as part of System Admin 
+ 
+
+### Tasks
+- [430](https://github.com/davidsowerby/krail/issues/430) BundleWriter for Database
+- [433](https://github.com/davidsowerby/krail/issues/433) Vaadin 7.5.0
+- [439](https://github.com/davidsowerby/krail/issues/439) Vaadin 7.5.1
+- [444](https://github.com/davidsowerby/krail/issues/444) DefaultOptionSource - should not need to be a @Singleton
+- [446](https://github.com/davidsowerby/krail/issues/446) InMemory "database" reader could be provided
+- [447](https://github.com/davidsowerby/krail/issues/447) Explicit Vaadin version fixed
+- [449](https://github.com/davidsowerby/krail/issues/449) Vaadin 7.5.2
+- [450](https://github.com/davidsowerby/krail/issues/450) Revisit Option and Pattern (persistence) defaults
+- [452](https://github.com/davidsowerby/krail/issues/452) Shiro 1.2.4
+- [454](https://github.com/davidsowerby/krail/issues/454) Option conversion for all core Option types
+- [455](https://github.com/davidsowerby/krail/issues/455) Vaadin 7.5.3
+ 
+
+### Documentation
+- [447](https://github.com/davidsowerby/krail/issues/447) Explicit Vaadin version fixed
+ 
+
+
+## Detail
+
+Released at version 0.9.6
+
+---
+
+Release notes and version.properties generated
+
+---
+
+Pre-release - update version descriptions and version properties
+
+
+---
+
+Tutorial step 09 completed
+
+
+---
+
+Tutorial step 08a verified and updated
+
+
+---
+
+Tutorial step 08 verified and updated
+
+
+---
+
+Tutorial step 07 verified
+
+
+---
+
+Tutorial step 06 verified and updated
+
+
+---
+
+Tutorial step 05 verified and updated
+
+
+---
+
+Tutorial step 04 verified
+
+
+---
+
+Tutorial step 03 verified
+
+
+---
+
+Tutorial step 02 verified
+
+
+---
+
+Tutorial step 01 verified
+
+
+---
+
+Fix [455](https://github.com/davidsowerby/krail/issues/455) Vaadin 7.5.3
+
+
+---
+
+Fix [454](https://github.com/davidsowerby/krail/issues/454) String conversion provided for all core Option data types
+
+OptionList and AnnotationOptionList added.  Both retain a predictable order, and with ```DefaultOptionStringConverter``` OptionList will take any element type that is also supported by ```DefaultOptionStringConverter```
+
+
+---
+
+Fix [449](https://github.com/davidsowerby/krail/issues/449) Vaadin 7.5.2
+
+
+---
+
+Fix [452](https://github.com/davidsowerby/krail/issues/452) Shiro 1.2.4
+
+
+---
+
+Fix [450](https://github.com/davidsowerby/krail/issues/450) Pattern and Option defaults
+
+Significant change to the way I18N patterns are managed through to persistence.  PatternDao implementations replace the BundleReader/BundleWriter implementations
+Support for properties files as persistence for Krail core dropped, but there is an open issue [451](https://github.com/davidsowerby/krail/issues/451) to provide utility support.
+I18NModule now enables simpler selection of I18N pattern sources, and also add targets for use with auto-stub.
+PatternSourceProvider added to simplify injection of pattern related Guice configuration
+PatternUtility completely re-implemented
+Option defaults not changed
+Test coverage improved
+
+
+---
+
+Fix [447](https://github.com/davidsowerby/krail/issues/447) Tutorial updated
+
+No longer need to specify the Vaadin version.
+Tutorial intro includes the need for Gradle 2.5, as required by the plugin update
+
+
+---
+
+Fix [448](https://github.com/davidsowerby/krail/issues/448) InMemory option dao available by default
+
+The ```DefaultBindingManager``` calls InMemoryModule.provideOptionDao() in addPersistenceModules.
+GuiceModuleTestBase created for Spock tests
+
+
+---
+
+Fix [446](https://github.com/davidsowerby/krail/issues/446) InMemoryBundleReader and Writer implemented by default
+
+Developer does not need to provide implementations now.
+Tests added, and merged into a single Spock test, coverage improved
+
+
+---
+
+Fix [444](https://github.com/davidsowerby/krail/issues/444) Removed @Singleton from DefaultOptionSource
+
+
+---
+
+Fix [432](https://github.com/davidsowerby/krail/issues/432) Validation keys added to export
+
+Validation reworked.  ValidationKey provides a complete set of I18NKey to replace the Apache BVal string based keys, and there is now no need for the developer to provide substitution.
+ The translations provided by BVal have been transposed.
+ Exporting ValidationKey added to PatternUtility and the Systems Management pages
+ The option to include the field name in the validation message has been removed - as this is based on the property name it also requires translation, which is better done outside of the validation process.
+
+
+---
+
+See [432](https://github.com/davidsowerby/krail/issues/432) Export keys added to PatternUtility
+
+Does not yet include Validation keys, and is still to be added to a Sys Admin page
+
+Fix [430](https://github.com/davidsowerby/krail/issues/430) BundleWriter for Database.  Much of the BundleWriter was actually done earlier
+
+Dev guide - correction to I18N documentation
+
+See [432](https://github.com/davidsowerby/krail/issues/432) Export keys
+
+Export of LabelKey, DescriptionKey and MessageKey made available in @Experimental page in SystemAdminPages.  ValidationKeys still to do
+ Translate API extended to include option to disable check for supported locales
+
+See [432](https://github.com/davidsowerby/krail/issues/432) ValidationKey added
+
+Keys defined for all the JSR303 and the 2 additional BVal validation messages.  Translations for en, es,de,it transferred from BVal
+
+
+---
+
+Fix [439](https://github.com/davidsowerby/krail/issues/439) Vaadin 7.5.1
+
+
+---
+
+Fix [377](https://github.com/davidsowerby/krail/issues/377) Removed FileSitemap
+
+
+---
+
+refactoring krail-jpa
+
+
+---
+
+IDE incorrectly removing "unnecessary" cast.  Using explicit intermediate variable to overcome
+
+Cast had gone missing from ```DatabaseBundleWriterBase```
+Javadoc correction to ```Dao```
+
+
+---
+
+See [14](https://github.com/davidsowerby/krail-jpa/issues/14) Pattern persistence separated from Option
+
+ PatternEntity  renamed PatternEntity_LongInt to reflect that it is only for use with Long id and integer version
+ Changed to principle of sub-classing ```DatabaseBundleReaderBase``` and ```DatabaseBundleWriterBase```, so that the sub-classes can be added to the bundle sources in ```18NModule```
+ CombinedContainerProvider removed
+
+
+---
+
+OptionModule active source set by default
+
+to maintain principle of working "out-of-the-box", active source set to InMemory in ```DefaultBindingManager```
+
+
+---
+
+See [12](https://github.com/davidsowerby/krail-jpa/issues/12)  OptionDao.write returns saved entity
+
+
+---
+
+Separated OptionContainer from Pattern
+
+Data now loads correctly but issue with Jpa method of storing entity (davidsowerby/krail-jpa#12)
+
+
+---
+
+Fix [438](https://github.com/davidsowerby/krail/issues/438) OptionPopup scrolls
+
+Used Panel to hold baseLayout
+
+
+---
+
+OptionView shows active and selected options sources
+
+Renaming to DefaultOptionSource
+OptionKey is no longer immutable, but there is a setter only for the default value.  This is useful for setting a common default for groups of options (see ```SourcePanel``` for an example)
+
+
+---
+
+CombinedContainerProvider added, enables a single point of selection for Option or Pattern containers.  Use with caution
+
+
+---
+
+InMemoryContainer added.  ContainerType move to krail core from krail-jpa
+
+
+---
+
+VaadinContainerProvider returns DefaultJpaContainerProvider with correct EntityManagerProvider injected
+
+
+---
+
+Dynamic selection of OptionDao  (see #434) and PatternDao (see #435)
+
+Both these DAOs now use annotations for InMemory and JPA persistence units - even an unannotated JPA PU actually gets an annotated (@CoreDao)  DAO.
+
+ These allows the implementation used by  Krail core to be changed externally, and dynamically through CoreOptionDaoProvider and CorePatternDaoProvider
+
+ Many of the changes in this commit are a result of  enforcing a more consistent apprach tot he use ofOptional in the Option framework.  All values to and from Option are natively typed.  All values to and from OptionCache, DefaultOptionCacheLoader,  OptionDao are wrapped in Optional.
+
+ Selection of the active Dao (and therefore persistence source) is via the activeDao() methods of the OptionModule and I18NModule
+
+
+---
+
+Fix [433](https://github.com/davidsowerby/krail/issues/433) Vaadin 7.5.0
+
+
+---
+
+Tutorial update for use of @CoreDao
+
+
+---
+
+Persistence Integration and JPA  improvements
+
+Some small changes in Krail core to make Dao structure simpler
+Major changes in krail-jpa to provide a single, simplified, transaction-managed generic Dao (```BaseJpaDao```).  krail-jpa also has a simplified API for instance configuration.  This includes removing BlockDao and StatementDao which were not very useful in practice.
+Generic Dao can be instantiated for any persistence unit, using annotation identification.
+The test-app  adds tests for Dao providers to ensure that bindings are operating correctly
+
+All DAOs now are annotated (for krail core the annotation is @CoreDao).  This makes it possible to configure any future persistence module to provide persistence for Krail core.    All persistence modules should now implement KrailPersistenceModule
+
+  The persistence elements of Option and I18N have been taken out of their respective Guice modules, and placed in a separate InMemoryModule - the latter now represents the equivalent of a persistence module and is therefore readily interchangeable.
+
+  A lot of tests were changed to incorporate TestPersistenceModule (which is just InMemoryModule with some pre-configuration)
+
+
+---
+
+Changed Person<Integer,Integer> to Person<Long,Integer>  to use with StandardJPADao
+
+
+---
+
+Tutorial 08a complete
+
+
+---
+
+Javadoc only
+
+
+---
+
+PatternDao binding moved to I18NModule
+
+PatternDao binding was in DataModule, but this caused a massive and inappropriate dependency on DataModule
+
+
+---
+
+Additional debug statements in DefaultI18NFiledScanner, no code changes
+
+
+---
+
+Default PatternDao added
+
+
+---
+
+Tests added, no changes needed
+
+
+---
+
+Tutorial 08a standard components done
+
+
+---
+
+Javadoc only
+
+
+---
+
+Tutorial 08 completed
+
+
+---
+
+Separated InMemoryPatternStrore, Singleton scoped
+
+
+---
+
+Added cleanup() to clearCache() methods for immediacy
+
+
+---
+
+Tutorial 08 additions
+
+
+---
+
+I18N integration improvements
+
+Redundant check for default locale in supported locales removed from DefaultCurrentLocale
+Added database bundle reader to I18NModule
+Created InMemoryPatternDao
+DataModule cleaned up and fluent method added
+
+
+---
+
+Fix [429](https://github.com/davidsowerby/krail/issues/429)  Fluent methods in I18NModule
+
+All relevant methods now fluent, so this module could now be fully configured without sub-classing.
+Also made naming more consistent - the terms 'source' and 'reader' had been mixed up
+Some breaking changes because of the renaming
+
+
+---
+
+See [429](https://github.com/davidsowerby/krail/issues/429) I18NModule changes
+
+Removed the code relating to 'excludeDrillDown' - this was made redundant by [389](https://github.com/davidsowerby/krail/issues/389) but got left behind
+
+
+---
+
+Tutorial 08 single language only
+
+
+---
+
+Tutorial 02 - removed creation of Caption, it is not used until Tutorial 08
+
+
+---
+
+Merge remote-tracking branch 'origin/master'
+
+
+---
+
+Tutorial 08 started
+
+
+---
+
+Merge pull request [427](https://github.com/davidsowerby/krail/pull/427) from Odhrean/develop
+
+Update tutorial06.md
+
+---
+
+Corrections to Tutorial 07
+
+
+---
+
+Update tutorial06.md
+
+Now  "tutorial.completed from krail.ini is unchanged as there is no value for it in moreConfig.ini" makes sense :)
 
 ---
 ---
