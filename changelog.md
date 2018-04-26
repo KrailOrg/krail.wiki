@@ -2,7 +2,25 @@
 # Change Log for krail
 
 
-# [0.16.1.0](https://github.com/davidsowerby/krail/tree/) (2018-04-18)
+# [0.16.2.0](https://github.com/davidsowerby/krail/tree/) (2018-04-26)
+
+## Summary
+
+- Updated Kotlin.  Updated q3c-util to bring in GuiceKeyProxy (see #690).  Cleared some compiler warnings
+
+
+## Issues closed
+   None
+
+## Detail
+
+Updated Kotlin.  Updated q3c-util to bring in GuiceKeyProxy (see #690).  Cleared some compiler warnings
+
+
+---
+---
+
+# [0.16.1.0](https://github.com/davidsowerby/krail/tree/0.16.1.0) (2018-04-18)
 
 ## Summary
 
@@ -1525,187 +1543,6 @@ Deleted coveralls and travis files
 ---
 
 Updated gitignore to exclude all IDEA project files
-
-
----
----
-
-# [0.9.9](https://github.com/davidsowerby/krail/tree/0.9.9) (2016-02-18)
-
-## Summary
-
-- Released at version 0.9.9
-- Fix [539](https://github.com/davidsowerby/krail/issues/539) Vaadin 7.6.3
-- Fix [537](https://github.com/davidsowerby/krail/issues/537) Gradle needs groovy files in groovy folder
-- Fix [536](https://github.com/davidsowerby/krail/issues/536) Tutorial reference to Vaadin Push notes
-- See [535](https://github.com/davidsowerby/krail/issues/535) Test amendment
-- Fix [535](https://github.com/davidsowerby/krail/issues/535) Call to Broadcaster.broadcast with component
-- Fix [534](https://github.com/davidsowerby/krail/issues/534) Translation test failures
-- Fix [533](https://github.com/davidsowerby/krail/issues/533) Logging for push
-- Fix [524](https://github.com/davidsowerby/krail/issues/524) Tutorial updates
-- See [524](https://github.com/davidsowerby/krail/issues/524) Tutorial updates
-- Fix [532](https://github.com/davidsowerby/krail/issues/532) ViewBase getTranslate() added
-- Fix [530](https://github.com/davidsowerby/krail/issues/530) ConfigurationModuleBase addConfig() made public
-- Fix [526](https://github.com/davidsowerby/krail/issues/526) Test base and helpers moved to testUtil
-- Fix [525](https://github.com/davidsowerby/krail/issues/525) Removed UnitTestFor annotation
-- Readme date
-- See [513](https://github.com/davidsowerby/krail/issues/513) Badges added
-- See [513](https://github.com/davidsowerby/krail/issues/513) Separation from master
-- See [513](https://github.com/davidsowerby/krail/issues/513) .travis.yml
-- See [513](https://github.com/davidsowerby/krail/issues/513) Move Spock tests
-- Fix [522](https://github.com/davidsowerby/krail/issues/522) Gitter badge added
-
-
-## Issues closed
-
-### Fixes
-- [530](https://github.com/davidsowerby/krail/issues/530) ConfigurationModuleBase.addConfig() needs to be public
-- [532](https://github.com/davidsowerby/krail/issues/532) Translate must be visible in ViewBase sub-classes
-- [534](https://github.com/davidsowerby/krail/issues/534) Translation tests failing
- 
-
-### Quality
-- [534](https://github.com/davidsowerby/krail/issues/534) Translation tests failing
- 
-
-### Tasks
-- [522](https://github.com/davidsowerby/krail/issues/522) Gitter tag on README
-- [524](https://github.com/davidsowerby/krail/issues/524) Check Tutorial
-- [526](https://github.com/davidsowerby/krail/issues/526) Move test base and helpers to enable JPA separation
-- [533](https://github.com/davidsowerby/krail/issues/533) Improve logging for push
-- [535](https://github.com/davidsowerby/krail/issues/535) Broadcaster.broadcast() needs to be easier to call
-- [539](https://github.com/davidsowerby/krail/issues/539) Vaadin 7.6.3
- 
-
-### Documentation
-- [524](https://github.com/davidsowerby/krail/issues/524) Check Tutorial
-- [536](https://github.com/davidsowerby/krail/issues/536) Tutorial should reference push config info in Vaadin documentation
- 
-
-
-## Detail
-
-Released at version 0.9.9
-
----
-
-Fix [539](https://github.com/davidsowerby/krail/issues/539) Vaadin 7.6.3
-
-
----
-
-Fix [537](https://github.com/davidsowerby/krail/issues/537) Gradle needs groovy files in groovy folder
-
-
----
-
-Fix [536](https://github.com/davidsowerby/krail/issues/536) Tutorial reference to Vaadin Push notes
-
-
----
-
-See [535](https://github.com/davidsowerby/krail/issues/535) Test amendment
-
-Should have been with previous commit
-
-
----
-
-Fix [535](https://github.com/davidsowerby/krail/issues/535) Call to Broadcaster.broadcast with component
-
-A bit more logging added in PushMessageRouter
-
-
----
-
-Fix [534](https://github.com/davidsowerby/krail/issues/534) Translation test failures
-
-TestLabelKey had been moved to testUtil, but its associated translations had not
-
-
----
-
-Fix [533](https://github.com/davidsowerby/krail/issues/533) Logging for push
-
-Removed clear text messages from logging, replaced with UIKey (sender) identifier and message id
-
-
----
-
-Fix [524](https://github.com/davidsowerby/krail/issues/524) Tutorial updates
-
-Updates to krail 0.9.9, for sections 1-12 inclusive
-
-
----
-
-See [524](https://github.com/davidsowerby/krail/issues/524) Tutorial updates
-
-Updates to krail 0.9.9, for sections 1-9 inclusive
-
-
----
-
-Fix [532](https://github.com/davidsowerby/krail/issues/532) ViewBase getTranslate() added
-
-
----
-
-Fix [530](https://github.com/davidsowerby/krail/issues/530) ConfigurationModuleBase addConfig() made public
-
-
----
-
-Fix [526](https://github.com/davidsowerby/krail/issues/526) Test base and helpers moved to testUtil
-
-Also refactored packages to mirror the core structure
-
-
----
-
-Fix [525](https://github.com/davidsowerby/krail/issues/525) Removed UnitTestFor annotation
-
-Not used consistently, serves no real purpose
-
-
----
-
-Readme date
-
-
----
-
-See [513](https://github.com/davidsowerby/krail/issues/513) Badges added
-
-Travis and Coveralls badges added.  Item 8 complete
-
-
----
-
-See [513](https://github.com/davidsowerby/krail/issues/513) Separation from master
-
-Items 1, 2 & 3 completed
-
-
----
-
-See [513](https://github.com/davidsowerby/krail/issues/513) .travis.yml
-
-Items 4 & 5 done (should not actually copy coveralls.yml, the key is different)
-
-
----
-
-See [513](https://github.com/davidsowerby/krail/issues/513) Move Spock tests
-
-Item 6 complete, all Spock tests in the src/test/groovy folder
-
-
----
-
-Fix [522](https://github.com/davidsowerby/krail/issues/522) Gitter badge added
-
-Also added licence as badge
 
 
 ---
