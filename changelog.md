@@ -2,7 +2,41 @@
 # Change Log for krail
 
 
-# [0.16.2.0](https://github.com/davidsowerby/krail/tree/) (2018-04-26)
+# [0.16.3.0](https://github.com/davidsowerby/krail/tree/) (2018-04-27)
+
+## Summary
+
+- Update version and release notes
+- Fix [690](https://github.com/KrailOrg/krail/issues/690) In UIScope, Guice keys are proxied using GuiceKeyProxy, readObject / writeObject methods introduced
+- Kotlin "org.jetbrains.kotlin.jvm" changed to old format to enable use of version variable
+
+
+## Issues closed
+
+### Fixes
+- [690](https://github.com/KrailOrg/krail/issues/690) UIScope Serialization fails if it has content
+ 
+
+
+## Detail
+
+Update version and release notes
+
+
+---
+
+Fix [690](https://github.com/KrailOrg/krail/issues/690) In UIScope, Guice keys are proxied using GuiceKeyProxy, readObject / writeObject methods introduced
+
+
+---
+
+Kotlin "org.jetbrains.kotlin.jvm" changed to old format to enable use of version variable
+
+
+---
+---
+
+# [0.16.2.0](https://github.com/davidsowerby/krail/tree/0.16.2.0) (2018-04-26)
 
 ## Summary
 
@@ -1143,407 +1177,6 @@ Kotlin to 1.1.4-2
 ---
 
 Update README.md
-
----
----
-
-# [0.10.0.0](https://github.com/davidsowerby/krail/tree/0.10.0.0) (2017-08-23)
-
-## Summary
-
-- Enabled release
-- Fix [603](https://github.com/davidsowerby/krail/issues/603) KayTee applied.  Release at 0.10.0.0
-- Fix [543](https://github.com/davidsowerby/krail/issues/543) net.jodah.typetools removed, no longer used
-- Fix [596](https://github.com/davidsowerby/krail/issues/596), Fix [595](https://github.com/davidsowerby/krail/issues/595) Updated test dependencies, cleaned up test layout
-- Fix [619](https://github.com/davidsowerby/krail/issues/619) mkdocs.yml had been scrambled by some wayward search and replace
-- Fix [600](https://github.com/davidsowerby/krail/issues/600) Vaadin 7.7.10
-- Fix [598](https://github.com/davidsowerby/krail/issues/598) Shiro to 1.4.0
-- Fix [553](https://github.com/davidsowerby/krail/issues/553) Guice 4.1.0
-- Application configuration moved to krail-config.  Current refactoring task now complete
-- Renamed VaadinI18NModule to KrailI18NModule to be consistent.  All unit and functional tests green.  I18N and Option refactoring complete
-- Corrected another missing binding.  Units tests pass, functional tests have the same failures as at start (see davidsowerby/krail-testApp#18)
-- Corrected some missing bindings
-- Updated release notes
-- I18N and Option are external
-- Updated option-api, which now eliminates the need for i18n-persist-api
-- Switched to option-api (which now incorporates option-persist-api)
-- `OptionContainerProvider` moves to `uk.q3c.krail.option.persist.OptionContainerProvider`
-- krail-config-api extracted.  AbstractServiceModule and DependencyDefinition extract to krail-service-api
-- krail-service-api extracted.  NamedAndDescribed moved to krail-i18n-api.  eventbus-api extracted
-- Package rename 'uk.q3c.krail.core.services' becomes 'uk.q3c.krail.core.service'
-- External krail-option-persist-api
-- External krail-i18n-persist-api
-- OptionKey definitions moved from PatternSourceProvider to DefaultPatternSourceProvider, I18NKeys defined for I18n persist
-- External option-api
-- External persist-api
-- External i18n-api
-- VaadinContainerProvider is parameterised.  Moved JPAContainer interfaces back to krail-jpa.
-- Moved JPAContainer interfaces in to the core from krail-jpa to remove krail-jpa dependency on Vaadin
-- Relocated 'In Memory' and Container related classes
-- I18N pacage free of references to Shiro and Vaadin
-- I18NModule javadoc change only, references to Vaadin removed.  TestI18NModule redundant PatternSource binding removed
-- DefaultClassPatternDao uses OptionContext instead of VaadinOptionContext
-- DefaultPatternCacheLoader uses OptionContext instead of VaadinOptionContext
-- PatternSourceProvider uses OptionContext instead of VaadinOptionContext
-- I18NModule binding of CurrentLocale is to DefaultCurrentLocale.  VaadinI18NModule binds to VaadinCurrentLocale
-- Binding methods in I18NModule overridden in `VaadinI18NModule` to use Vaadin related scopes
-- `OptionSource` and `DefaultOptionSource` have getContainer() method moved to `VaadinOptionSource` and `DefaultOptionSource`, to remove dependency on Vaadin
-- OptionContext changed to remove dependency on Vaadin
-- Javadoc incorrect but also create import on Vaadin
-- Scope binding removed from OptionCache binding, removes dependency on Vaadin
-- SimpleUserHierarchy replaced with DefaultUserHierarchy to decouple Option from Shiro
-- - There were some annotations with names beginning with '@Default', which can cause a name clash, as most implementations are 'Defaultxxx'.  The following annotations changed:
-- PermissionVerifier introduced to help decouple Option from Shiro
-- First cut at relocating Option
-- PersistenceConfigurationException added
-- MockTranslate improved.  VaadinI18NModule added. DefaultTranslate implements "strictness" from MessageFormat2
-- uk.q3c.krail.core.testutil.option and uk.q3c.krail.core.testutil.i18n moved to uk.q3c.krail.option.test and uk.q3c.krail.i18n.test
-- Scope of `DefaultOptionCache` is set in `OptionModule` instead of by annotation
-- KrailPersistenceUnitHelper split into I18NPersistenceHelper and OptionPersistenceHelper
-- KrailPersistenceUnit split into I18NPersistenceEnabler and OptionPersistenceEnabler
-- Re-arranged i18n to accommodate persistence structure
-- Moved I18n to proposed new location. BusMessage moved out to **eventbus-api**
-- Refactoring uk.q3c.krail.core.data, most moved to uk.q3c.krail.persist
-- Config package restructured
-- Utility classes moved to q3c-util
-- Updated Readme
-- @Nonnull and @Nullable removed from all.  These are not applied consistently enough to be reliable, and the IDE can often generate different test results (from Gradle) by applying runtime assertions on these annotations
-- Deleted coveralls and travis files
-- Updated gitignore to exclude all IDEA project files
-
-
-## Issues closed
-
-### Fixes
-- [619](https://github.com/davidsowerby/krail/issues/619) ReadTheDocs failed
- 
-
-### Tasks
-- [543](https://github.com/davidsowerby/krail/issues/543) net.jodah:typetools 0.4.5
-- [553](https://github.com/davidsowerby/krail/issues/553) com.google.inject:guice 4.1.0
-- [595](https://github.com/davidsowerby/krail/issues/595) org.spockframework:spock-core 1.1-groovy-2.4
-- [596](https://github.com/davidsowerby/krail/issues/596) org.assertj:assertj-core 3.7.0
-- [598](https://github.com/davidsowerby/krail/issues/598) org.apache.shiro:shiro-all 1.4.0
-- [600](https://github.com/davidsowerby/krail/issues/600)  com.vaadin:vaadin-server 7.7.10
- 
-
-### Documentation
-- [619](https://github.com/davidsowerby/krail/issues/619) ReadTheDocs failed
- 
-
-
-## Detail
-
-Enabled release
-
-
----
-
-Fix [603](https://github.com/davidsowerby/krail/issues/603) KayTee applied.  Release at 0.10.0.0
-
-
----
-
-Fix [543](https://github.com/davidsowerby/krail/issues/543) net.jodah.typetools removed, no longer used
-
-
----
-
-Fix [596](https://github.com/davidsowerby/krail/issues/596), Fix [595](https://github.com/davidsowerby/krail/issues/595) Updated test dependencies, cleaned up test layout
-
-All testCompile dependencies updated to latest versions
-Unnecessary use of compile for test dependencies removed, Spock still needed for OptionDaoTestBase (which is used externally, hence in src branch)
-
-
----
-
-Fix [619](https://github.com/davidsowerby/krail/issues/619) mkdocs.yml had been scrambled by some wayward search and replace
-
-
----
-
-Fix [600](https://github.com/davidsowerby/krail/issues/600) Vaadin 7.7.10
-
-
----
-
-Fix [598](https://github.com/davidsowerby/krail/issues/598) Shiro to 1.4.0
-
-
----
-
-Fix [553](https://github.com/davidsowerby/krail/issues/553) Guice 4.1.0
-
-Required later version of commons-beanutils
-TestKrailI18NModule+ moved to java folder - not visible to all tests when in Groovy folder
-
-
----
-
-Application configuration moved to krail-config.  Current refactoring task now complete
-
-EventBus and Service packages will be reviewed when we consider Eclipse Vert.x, as either could end up being replaced
-
-
----
-
-Renamed VaadinI18NModule to KrailI18NModule to be consistent.  All unit and functional tests green.  I18N and Option refactoring complete
-
-
----
-
-Corrected another missing binding.  Units tests pass, functional tests have the same failures as at start (see davidsowerby/krail-testApp#18)
-
-
----
-
-Corrected some missing bindings
-
-
----
-
-Updated release notes
-
-
----
-
-I18N and Option are external
-
-
----
-
-Updated option-api, which now eliminates the need for i18n-persist-api
-
-
----
-
-Switched to option-api (which now incorporates option-persist-api)
-
-
----
-
-`OptionContainerProvider` moves to `uk.q3c.krail.option.persist.OptionContainerProvider`
-
-
----
-
-krail-config-api extracted.  AbstractServiceModule and DependencyDefinition extract to krail-service-api
-
-
----
-
-krail-service-api extracted.  NamedAndDescribed moved to krail-i18n-api.  eventbus-api extracted
-
-
----
-
-Package rename 'uk.q3c.krail.core.services' becomes 'uk.q3c.krail.core.service'
-
-
----
-
-External krail-option-persist-api
-
-
----
-
-External krail-i18n-persist-api
-
-
----
-
-OptionKey definitions moved from PatternSourceProvider to DefaultPatternSourceProvider, I18NKeys defined for I18n persist
-
-
----
-
-External option-api
-
-
----
-
-External persist-api
-
-
----
-
-External i18n-api
-
-
----
-
-VaadinContainerProvider is parameterised.  Moved JPAContainer interfaces back to krail-jpa.
-
-
----
-
-Moved JPAContainer interfaces in to the core from krail-jpa to remove krail-jpa dependency on Vaadin
-
-
----
-
-Relocated 'In Memory' and Container related classes
-
-All Container related classes remain in the core, as they relate only to Vaadin (though they will become redundant under Vaadin 8)
-All classes relating to the provision of In Memory "persistence", are within **option** and **option-api**, primarily for use in testing
-
-
----
-
-I18N pacage free of references to Shiro and Vaadin
-
-
----
-
-I18NModule javadoc change only, references to Vaadin removed.  TestI18NModule redundant PatternSource binding removed
-
-
----
-
-DefaultClassPatternDao uses OptionContext instead of VaadinOptionContext
-
-
----
-
-DefaultPatternCacheLoader uses OptionContext instead of VaadinOptionContext
-
-
----
-
-PatternSourceProvider uses OptionContext instead of VaadinOptionContext
-
-
----
-
-I18NModule binding of CurrentLocale is to DefaultCurrentLocale.  VaadinI18NModule binds to VaadinCurrentLocale
-
-
----
-
-Binding methods in I18NModule overridden in `VaadinI18NModule` to use Vaadin related scopes
-
-
----
-
-`OptionSource` and `DefaultOptionSource` have getContainer() method moved to `VaadinOptionSource` and `DefaultOptionSource`, to remove dependency on Vaadin
-
-
----
-
-OptionContext changed to remove dependency on Vaadin
-
-- `OptionContext.getOption()` changed to `OptionContext.optionInstance()`
-- `OptionContext` is parameterised to enable response to different change event types.
-- `VaadinOptionContext` extends `OptionContext` and replaces most existing uses of `OptionContext`
-
-
----
-
-Javadoc incorrect but also create import on Vaadin
-
-
----
-
-Scope binding removed from OptionCache binding, removes dependency on Vaadin
-
-
----
-
-SimpleUserHierarchy replaced with DefaultUserHierarchy to decouple Option from Shiro
-
-
----
-
-- There were some annotations with names beginning with '@Default', which can cause a name clash, as most implementations are 'Defaultxxx'.  The following annotations changed:
-    - `@DefaultUserHierarchy` renamed to  `@UserHierarchyDefault`
-    - `@DefaultActiveOptionSource` renamed to `@ActiveOptionSourceDefault`
-    - `@DefaultLocale` renamed to `@LocaleDefault`
-
-
----
-
-PermissionVerifier introduced to help decouple Option from Shiro
-
-
----
-
-First cut at relocating Option
-
-
----
-
-PersistenceConfigurationException added
-
-
----
-
-MockTranslate improved.  VaadinI18NModule added. DefaultTranslate implements "strictness" from MessageFormat2
-
-
----
-
-uk.q3c.krail.core.testutil.option and uk.q3c.krail.core.testutil.i18n moved to uk.q3c.krail.option.test and uk.q3c.krail.i18n.test
-
-
----
-
-Scope of `DefaultOptionCache` is set in `OptionModule` instead of by annotation
-
-
----
-
-KrailPersistenceUnitHelper split into I18NPersistenceHelper and OptionPersistenceHelper
-
-
----
-
-KrailPersistenceUnit split into I18NPersistenceEnabler and OptionPersistenceEnabler
-
-
----
-
-Re-arranged i18n to accommodate persistence structure
-
-
----
-
-Moved I18n to proposed new location. BusMessage moved out to **eventbus-api**
-
-
----
-
-Refactoring uk.q3c.krail.core.data, most moved to uk.q3c.krail.persist
-
-
----
-
-Config package restructured
-
-
----
-
-Utility classes moved to q3c-util
-
-
----
-
-Updated Readme
-
-
----
-
-@Nonnull and @Nullable removed from all.  These are not applied consistently enough to be reliable, and the IDE can often generate different test results (from Gradle) by applying runtime assertions on these annotations
-
-
----
-
-Deleted coveralls and travis files
-
-
----
-
-Updated gitignore to exclude all IDEA project files
-
 
 ---
 ---
