@@ -2,7 +2,107 @@
 # Change Log for krail
 
 
-# [0.16.3.0](https://github.com/davidsowerby/krail/tree/) (2018-04-27)
+# [0.16.4.3](https://github.com/davidsowerby/krail/tree/) (2018-05-10)
+
+## Summary
+
+- Updated Readme and Release notes
+- Dev guide corrections of links and formatting
+- Typo correction
+- User Guide checked for format and linking errors
+- Fix [695](https://github.com/KrailOrg/krail/issues/695) Documentation converted to rst and re-imported to ReadTheDocs
+- Removed old document control files
+- Title added
+- Tutorial migrated to RST
+- Dev guide and User guide files converted to RST.  Document structure organised.  The files will need tidying up - there are some conversion errors.
+- Docs to RST
+- Merge branch 'doc-rst' of https://github.com/davidsowerby/krail into doc-rst
+- Serialization fixes
+- User guide converted to RST
+- Limited changelog versions to 10
+
+
+## Issues closed
+
+### Documentation
+- [695](https://github.com/KrailOrg/krail/issues/695) Consider migrating documentation back to ReadTheDocs
+ 
+
+
+## Detail
+
+Updated Readme and Release notes
+
+
+---
+
+Dev guide corrections of links and formatting
+
+
+---
+
+Typo correction
+
+
+---
+
+User Guide checked for format and linking errors
+
+
+---
+
+Fix [695](https://github.com/KrailOrg/krail/issues/695) Documentation converted to rst and re-imported to ReadTheDocs
+
+
+---
+
+Removed old document control files
+
+
+---
+
+Title added
+
+
+---
+
+Tutorial migrated to RST
+
+
+---
+
+Dev guide and User guide files converted to RST.  Document structure organised.  The files will need tidying up - there are some conversion errors.
+
+
+---
+
+Docs to RST
+
+
+---
+
+Merge branch 'doc-rst' of https://github.com/davidsowerby/krail into doc-rst
+
+
+---
+
+Serialization fixes
+
+
+---
+
+User guide converted to RST
+
+
+---
+
+Limited changelog versions to 10
+
+
+---
+---
+
+# [0.16.3.0](https://github.com/davidsowerby/krail/tree/0.16.3.0) (2018-04-27)
 
 ## Summary
 
@@ -1136,47 +1236,6 @@ Tutorial 'Getting Started' amended.  Tutorial functional at this point
 
 Amend Tutorial
 
-
----
----
-
-# [0.10.0.2](https://github.com/davidsowerby/krail/tree/0.10.0.2) (2017-08-27)
-
-## Summary
-
-- Disabled changelog, causing build to fail
-- Tutorial updates
-- KayTee plugin updated to 0.17.0.0
-- Kotlin to 1.1.4-2
-- Update README.md
-
-
-## Issues closed
-   None
-
-## Detail
-
-Disabled changelog, causing build to fail
-
-
----
-
-Tutorial updates
-
-
----
-
-KayTee plugin updated to 0.17.0.0
-
-
----
-
-Kotlin to 1.1.4-2
-
-
----
-
-Update README.md
 
 ---
 ---
