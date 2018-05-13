@@ -2,7 +2,59 @@
 # Change Log for krail
 
 
-# [0.16.4.3](https://github.com/davidsowerby/krail/tree/) (2018-05-10)
+# [0.16.5.1](https://github.com/davidsowerby/krail/tree/) (2018-05-13)
+
+## Summary
+
+- Fixed compile error in test
+- Serialization fixes.  SimpleContext moved to test folder
+- transfer
+- Glossary added
+- Documentation corrections
+- Fix [696](https://github.com/KrailOrg/krail/issues/696) Amended Tutorial - Options
+
+
+## Issues closed
+
+### Documentation
+- [696](https://github.com/KrailOrg/krail/issues/696) Typo in tutorial-options
+ 
+
+
+## Detail
+
+Fixed compile error in test
+
+
+---
+
+Serialization fixes.  SimpleContext moved to test folder
+
+
+---
+
+transfer
+
+
+---
+
+Glossary added
+
+
+---
+
+Documentation corrections
+
+
+---
+
+Fix [696](https://github.com/KrailOrg/krail/issues/696) Amended Tutorial - Options
+
+
+---
+---
+
+# [0.16.4.3](https://github.com/davidsowerby/krail/tree/0.16.4.3) (2018-05-10)
 
 ## Summary
 
@@ -1205,36 +1257,6 @@ Tutorial UI & Theme complete
 ---
 
 Tutorial 'Pages and Navigation' complete
-
-
----
----
-
-# [0.10.1.0](https://github.com/davidsowerby/krail/tree/0.10.1.0) (2017-08-27)
-
-## Summary
-
-- KayTee plugin updated
-- Tutorial 'Getting Started' amended.  Tutorial functional at this point
-- Amend Tutorial
-
-
-## Issues closed
-   None
-
-## Detail
-
-KayTee plugin updated
-
-
----
-
-Tutorial 'Getting Started' amended.  Tutorial functional at this point
-
-
----
-
-Amend Tutorial
 
 
 ---
