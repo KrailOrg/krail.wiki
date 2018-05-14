@@ -2,7 +2,41 @@
 # Change Log for krail
 
 
-# [0.16.5.1](https://github.com/davidsowerby/krail/tree/) (2018-05-13)
+# [0.16.6.0](https://github.com/davidsowerby/krail/tree/) (2018-05-14)
+
+## Summary
+
+- Fix [699](https://github.com/KrailOrg/krail/issues/699) Made I18NProcessor and VaadinNotification Serializable
+- KrailVerticle becomes SessionInitListener, see [671](https://github.com/KrailOrg/krail/issues/671)
+- VertxInjectorLocator creates Injector on demand
+
+
+## Issues closed
+
+### Fixes
+- [699](https://github.com/KrailOrg/krail/issues/699) DefaultI18NProcessor NotSerializable
+ 
+
+
+## Detail
+
+Fix [699](https://github.com/KrailOrg/krail/issues/699) Made I18NProcessor and VaadinNotification Serializable
+
+
+---
+
+KrailVerticle becomes SessionInitListener, see [671](https://github.com/KrailOrg/krail/issues/671)
+
+
+---
+
+VertxInjectorLocator creates Injector on demand
+
+
+---
+---
+
+# [0.16.5.1](https://github.com/davidsowerby/krail/tree/0.16.5.1) (2018-05-13)
 
 ## Summary
 
@@ -1186,77 +1220,6 @@ Vaadin8: Ran migration tool
 ---
 
 Disabled KayTee plugin
-
-
----
----
-
-# [0.10.2.0](https://github.com/davidsowerby/krail/tree/0.10.2.0) (2017-08-31)
-
-## Summary
-
-- Fix [626](https://github.com/davidsowerby/krail/issues/626) Gradle wrapper was git ignored
-- Tutorial I18N Components and Validation Complete
-- Tutorial I18N Complete
-- Tutorial User Access Control Complete
-- Tutorial Configuration from ini file complete
-- Tutorial Options and UserHierarchies Complete
-- Tutorial User Notification complete
-- Tutorial UI & Theme complete
-- Tutorial 'Pages and Navigation' complete
-
-
-## Issues closed
-   None
-
-## Detail
-
-Fix [626](https://github.com/davidsowerby/krail/issues/626) Gradle wrapper was git ignored
-
-Removed redundant Kotlin dependencies
-Updated wrapper task to 4.1
-Tutorial updates
-removed mavneLocal() from build.gradle to avoid difference between local and public run
-
-
----
-
-Tutorial I18N Components and Validation Complete
-
-
----
-
-Tutorial I18N Complete
-
-
----
-
-Tutorial User Access Control Complete
-
-
----
-
-Tutorial Configuration from ini file complete
-
-
----
-
-Tutorial Options and UserHierarchies Complete
-
-
----
-
-Tutorial User Notification complete
-
-
----
-
-Tutorial UI & Theme complete
-
-
----
-
-Tutorial 'Pages and Navigation' complete
 
 
 ---
