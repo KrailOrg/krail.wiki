@@ -2,7 +2,29 @@
 # Change Log for krail
 
 
-# [0.16.6.0](https://github.com/davidsowerby/krail/tree/) (2018-05-14)
+# [0.16.7.0](https://github.com/davidsowerby/krail/tree/) (2018-05-18)
+
+## Summary
+
+- Fix [700](https://github.com/KrailOrg/krail/issues/700) Push configuration modified for Vertx.  New package uk.q3c.core.env
+
+
+## Issues closed
+
+### Tasks
+- [700](https://github.com/KrailOrg/krail/issues/700) PushConfiguration for Vertx
+ 
+
+
+## Detail
+
+Fix [700](https://github.com/KrailOrg/krail/issues/700) Push configuration modified for Vertx.  New package uk.q3c.core.env
+
+
+---
+---
+
+# [0.16.6.0](https://github.com/davidsowerby/krail/tree/0.16.6.0) (2018-05-14)
 
 ## Summary
 
@@ -1107,119 +1129,6 @@ version to 0.14.0.0
 ---
 
 Updated release notes
-
-
----
----
-
-# [0.13.0.0-v7compat+1](https://github.com/davidsowerby/krail/tree/0.13.0.0-v7compat+1) (2017-10-03)
-
-## Summary
-
-- Disabled merge to master
-- Update kaytee-plugin to 0.18.10.0
-- Update Release Notes
-- Readme update - versions for Vaadin 8 transition
-- Readme update - versions for Vaadin 8 transition
-- Update kaytee-plugin, Fix [631](https://github.com/davidsowerby/krail/issues/631) and Fix [622](https://github.com/davidsowerby/krail/issues/622)
-- Fix [629](https://github.com/davidsowerby/krail/issues/629) Changed to v7 compatibility import for Tree.  All tests now pass
-- See [629](https://github.com/davidsowerby/krail/issues/629) Changed AbstractField and TextField imports to v7 compatibility type, fixes DefaultOptionPopupTest
-- Merge pull request [628](https://github.com/KrailOrg/krail/pull/628) from taurus227/vaadin8
-- Fix [607](https://github.com/davidsowerby/krail/issues/607) Change vaadin version to 8.1.3
-- Fix [607](https://github.com/davidsowerby/krail/issues/607) Changes for Vaadin8
-- Fix [627](https://github.com/davidsowerby/krail/issues/627) Change vaadin version to 8.1.3
-- Vaadin8: Ran migration tool
-- Disabled KayTee plugin
-
-
-## Issues closed
-
-### Fixes
-- [622](https://github.com/davidsowerby/krail/issues/622) KayTee build: Generate Change Log failed
-- [629](https://github.com/davidsowerby/krail/issues/629) Test failures after upgrade to Vaadin 8
-- [631](https://github.com/davidsowerby/krail/issues/631) Collaborators unable to build without API token
- 
-
-### Enhancements
-- [607](https://github.com/davidsowerby/krail/issues/607) Consider running as embedded
- 
-
-### Tasks
-- [627](https://github.com/davidsowerby/krail/issues/627) com.vaadin:vaadin-server 8.1.3
- 
-
-
-## Detail
-
-Disabled merge to master
-
-
----
-
-Update kaytee-plugin to 0.18.10.0
-
-
----
-
-Update Release Notes
-
-
----
-
-Readme update - versions for Vaadin 8 transition
-
-
----
-
-Readme update - versions for Vaadin 8 transition
-
-
----
-
-Update kaytee-plugin, Fix [631](https://github.com/davidsowerby/krail/issues/631) and Fix [622](https://github.com/davidsowerby/krail/issues/622)
-
-Update enables normal clone and build to take place without the need for API keys.  Cleaning up dependencies for Hamcrest matchers in the chain also appears to have fixed the change log generation failure
-
-
----
-
-Fix [629](https://github.com/davidsowerby/krail/issues/629) Changed to v7 compatibility import for Tree.  All tests now pass
-
-
----
-
-See [629](https://github.com/davidsowerby/krail/issues/629) Changed AbstractField and TextField imports to v7 compatibility type, fixes DefaultOptionPopupTest
-
-
----
-
-Merge pull request [628](https://github.com/KrailOrg/krail/pull/628) from taurus227/vaadin8
-
-Vaadin8
-
----
-
-Fix [607](https://github.com/davidsowerby/krail/issues/607) Change vaadin version to 8.1.3
-
-
----
-
-Fix [607](https://github.com/davidsowerby/krail/issues/607) Changes for Vaadin8
-
-
----
-
-Fix [627](https://github.com/davidsowerby/krail/issues/627) Change vaadin version to 8.1.3
-
-
----
-
-Vaadin8: Ran migration tool
-
-
----
-
-Disabled KayTee plugin
 
 
 ---
