@@ -2,7 +2,31 @@
 # Change Log for krail
 
 
-# [0.16.8.0](https://github.com/davidsowerby/krail/tree/) (2018-05-30)
+# [0.16.9.0](https://github.com/davidsowerby/krail/tree/) (2018-05-31)
+
+## Summary
+
+- Update krail-config to fix push failure
+- Devguide amendments
+
+
+## Issues closed
+   None
+
+## Detail
+
+Update krail-config to fix push failure
+
+
+---
+
+Devguide amendments
+
+
+---
+---
+
+# [0.16.8.0](https://github.com/davidsowerby/krail/tree/0.16.8.0) (2018-05-30)
 
 ## Summary
 
@@ -627,50 +651,6 @@ Many of the changed files migrated to Kotlin
 See [670](https://github.com/KrailOrg/krail/issues/670) Subject no longer stored directly in session
 
 Subject is not Serializable, but its principals are.  Principals are stored in the session, and a new Subject instance created to holde the principals when needed.
-
-
----
----
-
-# [0.15.0.0](https://github.com/davidsowerby/krail/tree/0.15.0.0) (2018-03-03)
-
-## Summary
-
-- Fix [659](https://github.com/KrailOrg/krail/issues/659) Vaadin to 8.3.1
-- Separated Guice module collation from Injector creation.
-- Fix [668](https://github.com/KrailOrg/krail/issues/668) Documentation restructured for a move to GitBook
-
-
-## Issues closed
-
-### Tasks
-- [655](https://github.com/KrailOrg/krail/issues/655) com.vaadin:vaadin-server 8.2.1
-- [659](https://github.com/KrailOrg/krail/issues/659) com.vaadin:vaadin-server 8.3.0
- 
-
-### Documentation
-- [668](https://github.com/KrailOrg/krail/issues/668) ReadTheDocs search not working
- 
-
-
-## Detail
-
-Fix [659](https://github.com/KrailOrg/krail/issues/659) Vaadin to 8.3.1
-
-Added notes on injector scope in Vert.x
-Also fix [655](https://github.com/KrailOrg/krail/issues/655) (earlier Vaadin version)
-
-
----
-
-Separated Guice module collation from Injector creation.
-
-This is in preparation for enabling Vert.x, and will also helps with integration testing, see [581](https://github.com/KrailOrg/krail/issues/581) and also with Kotlin DSL for module configuration, see [663](https://github.com/KrailOrg/krail/issues/663)
-
-
----
-
-Fix [668](https://github.com/KrailOrg/krail/issues/668) Documentation restructured for a move to GitBook
 
 
 ---
