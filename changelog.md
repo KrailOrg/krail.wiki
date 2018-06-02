@@ -2,7 +2,39 @@
 # Change Log for krail
 
 
-# [0.16.9.0](https://github.com/davidsowerby/krail/tree/) (2018-05-31)
+# [0.16.10.0](https://github.com/davidsowerby/krail/tree/) (2018-06-02)
+
+## Summary
+
+- Fix [693](https://github.com/KrailOrg/krail/issues/693) `UIKey` uses UUID instead of sequential count from `UIKeyProvider`.  `UIKeyProvider` removed as now redundant
+- Fix [691](https://github.com/KrailOrg/krail/issues/691) PageLoading and PageReady messages added.  Sent via MessageBus
+
+
+## Issues closed
+
+### Quality
+- [693](https://github.com/KrailOrg/krail/issues/693) UIKey needs a better method for incrementing
+ 
+
+### Enhancements
+- [691](https://github.com/KrailOrg/krail/issues/691) Signal "Application Ready"
+ 
+
+
+## Detail
+
+Fix [693](https://github.com/KrailOrg/krail/issues/693) `UIKey` uses UUID instead of sequential count from `UIKeyProvider`.  `UIKeyProvider` removed as now redundant
+
+
+---
+
+Fix [691](https://github.com/KrailOrg/krail/issues/691) PageLoading and PageReady messages added.  Sent via MessageBus
+
+
+---
+---
+
+# [0.16.9.0](https://github.com/davidsowerby/krail/tree/0.16.9.0) (2018-05-31)
 
 ## Summary
 
@@ -323,334 +355,6 @@ Updated Kotlin.  Updated q3c-util to bring in GuiceKeyProxy (see #690).  Cleared
 ## Detail
 
 Fix [6](https://github.com/KrailOrg/krail/issues/6).8.8 Vaadin to 8.3.3
-
-
----
----
-
-# [0.16.0.0](https://github.com/davidsowerby/krail/tree/0.16.0.0) (2018-04-17)
-
-## Summary
-
-- Build dependencies cleaned up, Readme and Release notes updated
-- Fix [684](https://github.com/KrailOrg/krail/issues/684) Documented AOP serialisation issue.  Fix [670](https://github.com/KrailOrg/krail/issues/670) All relevant classes Serializable
-- Corrected some build scope entries, incorrectly had compile scope, or are now unnecessary>  See [35](https://github.com/KrailOrg/krail-testApp/issues/35)
-- servlet-api is compileOnly, see [35](https://github.com/KrailOrg/krail-testApp/issues/35)
-- Correcting some fields to be final
-- Fix [685](https://github.com/KrailOrg/krail/issues/685) MasterSitemapQueue removed.  Also Fix [660](https://github.com/KrailOrg/krail/issues/660) MasterSitemap was held by MasterSitemapQueue and therefore did not need to be Singleton - it is now
-- Fixed serialisation for DefaultViewFactory, and migrated it to Kotlin.  Creating injector only when InjectorHolder.hasInjector is false (ServletContextListener)
-- Fixed serialisation for DefaultSitemapService. Migrated DefaultSitemapService to Kotlin
-- Corrected javadoc
-- Fix [683](https://github.com/KrailOrg/krail/issues/683) Removed ServicesModule.  It was uing AOP to invoke stop() during finalize()
-- Removed explicit dependency on service-api
-- Moved the invocation of InjectorFactory.createInjector to the ContextListener.  Explicitly forced versions of dependencies where conflicting
-- Merge remote-tracking branch 'origin/serial_1' into serial_1
-- See [670](https://github.com/KrailOrg/krail/issues/670) Service API and the implementation of it within Krail core simplified to better enable serialisation
-- Documentation typo
-- Dev guide goals added to contents
-- Documenting goals and objectives
-- Documenting goals and objectives
-- Documentation updates
-- Serailization in libraries and core complete, but Sitemap service needs to be externalised.  The "clever" part of AbstractService is giving some issues with serialisation
-- DefaultUserNotifier and OptionPopup are Serializable
-- SerializationSupport and InjectorLocator (interface only) moved to q3c-util 1.0.0.0
-- Made Serializable: SubjectProvider, BrowserProvider, UserQueryDao, VaadinCurrentLocale
-- Short form SerializationSupport invokation added for use in non-View and UI situation.  Several core classes made Serializable
-- VaadinCurrentLocale holds reference to SessionBusProvider instead of the bus instance
-- VaadinCurrentLocale made Serializable
-- Documentation amendments
-- Simplified bootstrap file structure
-- Documentation and log output changes
-- Exclusions for SerializationSupport simplified
-- Deserialization logic added to ScopedUI
-- Documentation updates
-- Documentation corrections after change to asciidoc
-- Documentation corrections after change to asciidoc
-- Converted documentation to asciidoc
-- ViewBase provides a readObject() method with `SerializationSupport` to re-inject from Guice where required after deserialization
-- Documentation updates
-- experimental
-- Functional tests passed
-- Replaced deprecated I18NKeys in tests
-- UserStatusChangeMessage replaced in VaadinCurrentLocale by UserHasLoggedIn
-- UserStatusChangeMessage replaced in UserSitemapBuilder by UserHasLoggedIn and UserHasLoggedOut
-- UserStatusChangeMessage replaced in DefaultNavigator by UserHasLoggedIn and UserHasLoggedOut
-- DefaultUserStatusPanel migrated to Kotlin, and uses new events, UserHasLoggedIn and UserHasLoggedOut
-- Moved login related I18NKeys to LoginLabelKey and LoginDescriptionKey - focus on feature context for I18NKey definition
-- see [670](https://github.com/KrailOrg/krail/issues/670) Subject serialisation uses a JWT
-- See [670](https://github.com/KrailOrg/krail/issues/670) Subject no longer stored directly in session
-
-
-## Issues closed
-
-### Fixes
-- [683](https://github.com/KrailOrg/krail/issues/683) Service serialisation fails
- 
-
-### Quality
-- [660](https://github.com/KrailOrg/krail/issues/660) Why is MasterSitemap not a Singleton?
-- [685](https://github.com/KrailOrg/krail/issues/685) Remove MasterSitemapQueue
- 
-
-### Tasks
-- [670](https://github.com/KrailOrg/krail/issues/670) Conform to Serializable sessions
- 
-
-### Documentation
-- [684](https://github.com/KrailOrg/krail/issues/684) Avoid using AOP 
- 
-
-
-## Detail
-
-Build dependencies cleaned up, Readme and Release notes updated
-
-
----
-
-Fix [684](https://github.com/KrailOrg/krail/issues/684) Documented AOP serialisation issue.  Fix [670](https://github.com/KrailOrg/krail/issues/670) All relevant classes Serializable
-
-SerializableSupport provided to assist in reconstructing dependencies through Guice as part of Deserialization
-
-
----
-
-Corrected some build scope entries, incorrectly had compile scope, or are now unnecessary>  See [35](https://github.com/KrailOrg/krail-testApp/issues/35)
-
-Removed completely: groovy-all,
-Removed from runtime: spock-core, spock-guice, hamcrest-core
-Removed from Krail: servlet-api, but still brought in by com.github.mcollovati.vertx:vertx-vaadin8:0.4.0
-No longer duplicated: jsoup
-
-
----
-
-servlet-api is compileOnly, see [35](https://github.com/KrailOrg/krail-testApp/issues/35)
-
-
----
-
-Correcting some fields to be final
-
-
----
-
-Fix [685](https://github.com/KrailOrg/krail/issues/685) MasterSitemapQueue removed.  Also Fix [660](https://github.com/KrailOrg/krail/issues/660) MasterSitemap was held by MasterSitemapQueue and therefore did not need to be Singleton - it is now
-
-
----
-
-Fixed serialisation for DefaultViewFactory, and migrated it to Kotlin.  Creating injector only when InjectorHolder.hasInjector is false (ServletContextListener)
-
-
----
-
-Fixed serialisation for DefaultSitemapService. Migrated DefaultSitemapService to Kotlin
-
-
----
-
-Corrected javadoc
-
-
----
-
-Fix [683](https://github.com/KrailOrg/krail/issues/683) Removed ServicesModule.  It was uing AOP to invoke stop() during finalize()
-
-AOP causes Serialization to fail, probably because the constructor for the byte enhanced class is not the same as the original class.  It is probably just easier never to use AOP!
-This needs to be documented, see [684](https://github.com/KrailOrg/krail/issues/684)
-
-
----
-
-Removed explicit dependency on service-api
-
-
----
-
-Moved the invocation of InjectorFactory.createInjector to the ContextListener.  Explicitly forced versions of dependencies where conflicting
-
-Made provision for an application startup class, but not yet used.  Added some debug logging
-
-
----
-
-Merge remote-tracking branch 'origin/serial_1' into serial_1
-
-
----
-
-See [670](https://github.com/KrailOrg/krail/issues/670) Service API and the implementation of it within Krail core simplified to better enable serialisation
-
-
----
-
-Documentation typo
-
-
----
-
-Dev guide goals added to contents
-
-
----
-
-Documenting goals and objectives
-
-
----
-
-Documenting goals and objectives
-
-
----
-
-Documentation updates
-
-
----
-
-Serailization in libraries and core complete, but Sitemap service needs to be externalised.  The "clever" part of AbstractService is giving some issues with serialisation
-
-
----
-
-DefaultUserNotifier and OptionPopup are Serializable
-
-
----
-
-SerializationSupport and InjectorLocator (interface only) moved to q3c-util 1.0.0.0
-
-
----
-
-Made Serializable: SubjectProvider, BrowserProvider, UserQueryDao, VaadinCurrentLocale
-
-
----
-
-Short form SerializationSupport invokation added for use in non-View and UI situation.  Several core classes made Serializable
-
-
----
-
-VaadinCurrentLocale holds reference to SessionBusProvider instead of the bus instance
-
-
----
-
-VaadinCurrentLocale made Serializable
-
-
----
-
-Documentation amendments
-
-
----
-
-Simplified bootstrap file structure
-
-
----
-
-Documentation and log output changes
-
-
----
-
-Exclusions for SerializationSupport simplified
-
-
----
-
-Deserialization logic added to ScopedUI
-
-
----
-
-Documentation updates
-
-
----
-
-Documentation corrections after change to asciidoc
-
-
----
-
-Documentation corrections after change to asciidoc
-
-
----
-
-Converted documentation to asciidoc
-
-
----
-
-ViewBase provides a readObject() method with `SerializationSupport` to re-inject from Guice where required after deserialization
-
-
----
-
-Documentation updates
-
-
----
-
-experimental
-
-
----
-
-Functional tests passed
-
-
----
-
-Replaced deprecated I18NKeys in tests
-
-
----
-
-UserStatusChangeMessage replaced in VaadinCurrentLocale by UserHasLoggedIn
-
-
----
-
-UserStatusChangeMessage replaced in UserSitemapBuilder by UserHasLoggedIn and UserHasLoggedOut
-
-
----
-
-UserStatusChangeMessage replaced in DefaultNavigator by UserHasLoggedIn and UserHasLoggedOut
-
-
----
-
-DefaultUserStatusPanel migrated to Kotlin, and uses new events, UserHasLoggedIn and UserHasLoggedOut
-
-
----
-
-Moved login related I18NKeys to LoginLabelKey and LoginDescriptionKey - focus on feature context for I18NKey definition
-
-
----
-
-see [670](https://github.com/KrailOrg/krail/issues/670) Subject serialisation uses a JWT
-
-The useful part of  the JWT (the body) is parsed out as a KrailJWTBody
-Many of the changed files migrated to Kotlin
-
-
----
-
-See [670](https://github.com/KrailOrg/krail/issues/670) Subject no longer stored directly in session
-
-Subject is not Serializable, but its principals are.  Principals are stored in the session, and a new Subject instance created to holde the principals when needed.
 
 
 ---
