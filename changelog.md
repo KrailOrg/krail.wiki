@@ -2,7 +2,29 @@
 # Change Log for krail
 
 
-# [0.16.10.0](https://github.com/davidsowerby/krail/tree/) (2018-06-02)
+# [0.16.11.0](https://github.com/davidsowerby/krail/tree/) (2018-06-03)
+
+## Summary
+
+- Fix [698](https://github.com/KrailOrg/krail/issues/698) Vaadin to 8.4.2
+
+
+## Issues closed
+
+### Tasks
+- [698](https://github.com/KrailOrg/krail/issues/698) com.vaadin:vaadin-server 8.4.1
+ 
+
+
+## Detail
+
+Fix [698](https://github.com/KrailOrg/krail/issues/698) Vaadin to 8.4.2
+
+
+---
+---
+
+# [0.16.10.0](https://github.com/davidsowerby/krail/tree/0.16.10.0) (2018-06-02)
 
 ## Summary
 
@@ -337,24 +359,6 @@ Kotlin "org.jetbrains.kotlin.jvm" changed to old format to enable use of version
 ## Detail
 
 Updated Kotlin.  Updated q3c-util to bring in GuiceKeyProxy (see #690).  Cleared some compiler warnings
-
-
----
----
-
-# [0.16.1.0](https://github.com/davidsowerby/krail/tree/0.16.1.0) (2018-04-18)
-
-## Summary
-
-- Fix [6](https://github.com/KrailOrg/krail/issues/6).8.8 Vaadin to 8.3.3
-
-
-## Issues closed
-   None
-
-## Detail
-
-Fix [6](https://github.com/KrailOrg/krail/issues/6).8.8 Vaadin to 8.3.3
 
 
 ---
