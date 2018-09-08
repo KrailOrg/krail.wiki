@@ -2,7 +2,29 @@
 # Change Log for krail
 
 
-# [0.16.12.0](https://github.com/davidsowerby/krail/tree/) (2018-09-06)
+# [0.16.13.0](https://github.com/davidsowerby/krail/tree/) (2018-09-08)
+
+## Summary
+
+- Fix [757](https://github.com/KrailOrg/krail/issues/757) Migrated BootstrapUI from test app.  Deleted LightweightUI - it was unused
+
+
+## Issues closed
+
+### Tasks
+- [757](https://github.com/KrailOrg/krail/issues/757) Migrate in BootstrapUI from test app
+ 
+
+
+## Detail
+
+Fix [757](https://github.com/KrailOrg/krail/issues/757) Migrated BootstrapUI from test app.  Deleted LightweightUI - it was unused
+
+
+---
+---
+
+# [0.16.12.0](https://github.com/davidsowerby/krail/tree/0.16.12.0) (2018-09-06)
 
 ## Summary
 
@@ -766,40 +788,6 @@ User guide converted to RST
 ---
 
 Limited changelog versions to 10
-
-
----
----
-
-# [0.16.3.0](https://github.com/davidsowerby/krail/tree/0.16.3.0) (2018-04-27)
-
-## Summary
-
-- Update version and release notes
-- Fix [690](https://github.com/KrailOrg/krail/issues/690) In UIScope, Guice keys are proxied using GuiceKeyProxy, readObject / writeObject methods introduced
-- Kotlin "org.jetbrains.kotlin.jvm" changed to old format to enable use of version variable
-
-
-## Issues closed
-
-### Fixes
-- [690](https://github.com/KrailOrg/krail/issues/690) UIScope Serialization fails if it has content
- 
-
-
-## Detail
-
-Update version and release notes
-
-
----
-
-Fix [690](https://github.com/KrailOrg/krail/issues/690) In UIScope, Guice keys are proxied using GuiceKeyProxy, readObject / writeObject methods introduced
-
-
----
-
-Kotlin "org.jetbrains.kotlin.jvm" changed to old format to enable use of version variable
 
 
 ---
